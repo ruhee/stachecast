@@ -235,18 +235,18 @@ export const AltHome = () => {
       </div>
       <p>
         We&rsquo;re looking at {totalStarts} appearances over 8 seasons, and the
-        &rsquo;stache styles make up the majority of those. Cease is
-        clean-shaven by far the least often of any style, which explains why it
-        freaked the Padres out so much.
+        &rsquo;stache styles make up the majority of those—Cease is clean-shaven
+        by far the least often of any style, which explains why it freaked the
+        Padres out so much.
       </p>
-      <p>So after all this, what can we conclude?</p>
+      <p>So, after all this, what can we conclude?</p>
       <p>
         As we&rsquo;ve seen, the &rsquo;stache & patch performs very respectably
-        on many metrics including velocity and <em>stuff</em>; it makes sense
+        on many metrics, including velocity and <em>stuff</em>; it makes sense
         that Cease returns to that well so often. It&rsquo;s working.
       </p>
       <p>
-        On the other hand, the respectably-long beard appears to be great for
+        On the other hand, the respectably-long beard outdoes everything else on
         things like high strikeout rate and generally going deep into a game.
       </p>
       <p>
