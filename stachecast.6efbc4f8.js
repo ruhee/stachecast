@@ -17414,7 +17414,6 @@ var _reactRouterDom = require("react-router-dom");
 var _credits = require("./components/Credits");
 var _releaseNotes = require("./components/ReleaseNotes");
 var _home = require("./components/Home");
-var _altHome = require("./components/AltHome");
 var _errorScreen = require("./components/ErrorScreen");
 const RootLayout = ()=>/*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("div", {
         className: "container",
@@ -17426,23 +17425,23 @@ const RootLayout = ()=>/*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("div", {
                     children: "STACHECAST"
                 }, void 0, false, {
                     fileName: "src/App.tsx",
-                    lineNumber: 16,
+                    lineNumber: 15,
                     columnNumber: 7
                 }, undefined)
             }, void 0, false, {
                 fileName: "src/App.tsx",
-                lineNumber: 15,
+                lineNumber: 14,
                 columnNumber: 5
             }, undefined),
             /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)((0, _reactRouterDom.Outlet), {}, void 0, false, {
                 fileName: "src/App.tsx",
-                lineNumber: 18,
+                lineNumber: 17,
                 columnNumber: 5
             }, undefined)
         ]
     }, void 0, true, {
         fileName: "src/App.tsx",
-        lineNumber: 14,
+        lineNumber: 13,
         columnNumber: 3
     }, undefined);
 _c = RootLayout;
@@ -17451,12 +17450,12 @@ const router = (0, _reactRouterDom.createBrowserRouter)([
         path: '/',
         element: /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)(RootLayout, {}, void 0, false, {
             fileName: "src/App.tsx",
-            lineNumber: 26,
+            lineNumber: 25,
             columnNumber: 14
         }, undefined),
         errorElement: /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)((0, _errorScreen.ErrorScreen), {}, void 0, false, {
             fileName: "src/App.tsx",
-            lineNumber: 27,
+            lineNumber: 26,
             columnNumber: 19
         }, undefined),
         children: [
@@ -17464,7 +17463,7 @@ const router = (0, _reactRouterDom.createBrowserRouter)([
                 index: true,
                 element: /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)((0, _home.Home), {}, void 0, false, {
                     fileName: "src/App.tsx",
-                    lineNumber: 29,
+                    lineNumber: 28,
                     columnNumber: 31
                 }, undefined)
             },
@@ -17472,7 +17471,7 @@ const router = (0, _reactRouterDom.createBrowserRouter)([
                 path: 'credits',
                 element: /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)((0, _credits.Credits), {}, void 0, false, {
                     fileName: "src/App.tsx",
-                    lineNumber: 30,
+                    lineNumber: 29,
                     columnNumber: 35
                 }, undefined)
             },
@@ -17480,16 +17479,8 @@ const router = (0, _reactRouterDom.createBrowserRouter)([
                 path: 'release-notes',
                 element: /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)((0, _releaseNotes.ReleaseNotes), {}, void 0, false, {
                     fileName: "src/App.tsx",
-                    lineNumber: 31,
+                    lineNumber: 30,
                     columnNumber: 41
-                }, undefined)
-            },
-            {
-                path: 'alt-home',
-                element: /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)((0, _altHome.AltHome), {}, void 0, false, {
-                    fileName: "src/App.tsx",
-                    lineNumber: 32,
-                    columnNumber: 36
                 }, undefined)
             }
         ]
@@ -17500,7 +17491,7 @@ const App = ()=>{
         router: router
     }, void 0, false, {
         fileName: "src/App.tsx",
-        lineNumber: 38,
+        lineNumber: 36,
         columnNumber: 10
     }, undefined);
 };
@@ -17514,7 +17505,7 @@ $RefreshReg$(_c1, "App");
   globalThis.$RefreshReg$ = prevRefreshReg;
   globalThis.$RefreshSig$ = prevRefreshSig;
 }
-},{"react/jsx-dev-runtime":"dVPUn","react-router-dom":"fKeYf","./components/Credits":"dQSXj","./components/ReleaseNotes":"bFBfa","./components/Home":"i0EQZ","./components/ErrorScreen":"98NKg","@parcel/transformer-js/src/esmodule-helpers.js":"jnFvT","@parcel/transformer-react-refresh-wrap/lib/helpers/helpers.js":"7h6Pi","./components/AltHome":"jMBTZ"}],"fKeYf":[function(require,module,exports,__globalThis) {
+},{"react/jsx-dev-runtime":"dVPUn","react-router-dom":"fKeYf","./components/Credits":"dQSXj","./components/ReleaseNotes":"bFBfa","./components/Home":"i0EQZ","./components/ErrorScreen":"98NKg","@parcel/transformer-js/src/esmodule-helpers.js":"jnFvT","@parcel/transformer-react-refresh-wrap/lib/helpers/helpers.js":"7h6Pi"}],"fKeYf":[function(require,module,exports,__globalThis) {
 /**
  * react-router-dom v7.18.4
  *
@@ -30228,14 +30219,24 @@ const Credits = ()=>/*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("div", {
                         lineNumber: 7,
                         columnNumber: 7
                     }, undefined),
-                    ". Beard data is from a combination of MLB highlight packages, Getty Images archives, and my eyes. All other data is from",
+                    ". Beard data is from a combination of MLB highlight packages, Getty Images archives, and my eyes. Stuff+ data is via",
+                    ' ',
+                    /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("a", {
+                        href: "https://www.fangraphs.com/players/dylan-cease/18525/dashboard?position=P",
+                        children: "FanGraphs"
+                    }, void 0, false, {
+                        fileName: "src/components/Credits.tsx",
+                        lineNumber: 12,
+                        columnNumber: 7
+                    }, undefined),
+                    ". All other data is from",
                     ' ',
                     /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("a", {
                         href: "https://www.baseball-reference.com/",
                         children: "Baseball Reference"
                     }, void 0, false, {
                         fileName: "src/components/Credits.tsx",
-                        lineNumber: 12,
+                        lineNumber: 16,
                         columnNumber: 7
                     }, undefined),
                     "."
@@ -30254,7 +30255,7 @@ const Credits = ()=>/*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("div", {
                         children: "Gareth"
                     }, void 0, false, {
                         fileName: "src/components/Credits.tsx",
-                        lineNumber: 16,
+                        lineNumber: 20,
                         columnNumber: 7
                     }, undefined),
                     ",",
@@ -30264,7 +30265,7 @@ const Credits = ()=>/*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("div", {
                         children: "Mike"
                     }, void 0, false, {
                         fileName: "src/components/Credits.tsx",
-                        lineNumber: 17,
+                        lineNumber: 21,
                         columnNumber: 7
                     }, undefined),
                     ", and",
@@ -30274,7 +30275,7 @@ const Credits = ()=>/*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("div", {
                         children: "Chris"
                     }, void 0, false, {
                         fileName: "src/components/Credits.tsx",
-                        lineNumber: 18,
+                        lineNumber: 22,
                         columnNumber: 7
                     }, undefined),
                     " for their exceptional advice, and to",
@@ -30284,7 +30285,7 @@ const Credits = ()=>/*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("div", {
                         children: "Phil"
                     }, void 0, false, {
                         fileName: "src/components/Credits.tsx",
-                        lineNumber: 20,
+                        lineNumber: 24,
                         columnNumber: 7
                     }, undefined),
                     " for the perfect name.",
@@ -30292,42 +30293,14 @@ const Credits = ()=>/*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("div", {
                 ]
             }, void 0, true, {
                 fileName: "src/components/Credits.tsx",
-                lineNumber: 14,
+                lineNumber: 18,
                 columnNumber: 5
             }, undefined),
             /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("h3", {
                 children: "Photos"
             }, void 0, false, {
                 fileName: "src/components/Credits.tsx",
-                lineNumber: 23,
-                columnNumber: 5
-            }, undefined),
-            /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("p", {
-                children: [
-                    "This is a silly side project worth absolutely no money and hopefully a few laughs; I\u2019m using these photos in the spirit of",
-                    ' ',
-                    /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("a", {
-                        href: "https://laws-lois.justice.gc.ca/eng/acts/c-42/page-6.html",
-                        children: "fair dealing"
-                    }, void 0, false, {
-                        fileName: "src/components/Credits.tsx",
-                        lineNumber: 27,
-                        columnNumber: 7
-                    }, undefined),
-                    ". If you are the owner of any of these photos and want them removed, please ",
-                    /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("a", {
-                        href: "mailto:ruhee.dewji@gmail.com",
-                        children: "email me"
-                    }, void 0, false, {
-                        fileName: "src/components/Credits.tsx",
-                        lineNumber: 31,
-                        columnNumber: 14
-                    }, undefined),
-                    "."
-                ]
-            }, void 0, true, {
-                fileName: "src/components/Credits.tsx",
-                lineNumber: 24,
+                lineNumber: 27,
                 columnNumber: 5
             }, undefined),
             /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("ul", {
@@ -30336,111 +30309,216 @@ const Credits = ()=>/*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("div", {
                         children: [
                             /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("a", {
                                 href: "https://stachecast.lol/cease-sacramento-sept7.jpg",
-                                children: "Link preview image"
+                                target: "_blank",
+                                rel: "noreferrer",
+                                children: "Link preview"
                             }, void 0, false, {
                                 fileName: "src/components/Credits.tsx",
-                                lineNumber: 35,
+                                lineNumber: 30,
                                 columnNumber: 9
                             }, undefined),
                             ": Scott Marshall/AP Photo"
                         ]
                     }, void 0, true, {
                         fileName: "src/components/Credits.tsx",
-                        lineNumber: 34,
+                        lineNumber: 29,
                         columnNumber: 7
                     }, undefined),
                     /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("li", {
                         children: [
-                            "Stache & patch image: Screenshot from",
-                            ' ',
                             /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("a", {
-                                href: "https://www.mlb.com/video/dylan-cease-talks-historic-blue-jays-debut",
-                                children: "this postgame interview"
+                                href: "https://stachecast.lol/clean.jpg",
+                                target: "_blank",
+                                rel: "noreferrer",
+                                children: "Clean shaven"
                             }, void 0, false, {
                                 fileName: "src/components/Credits.tsx",
-                                lineNumber: 42,
+                                lineNumber: 40,
                                 columnNumber: 9
                             }, undefined),
-                            ' ',
-                            "at MLB.com"
+                            ": Orlando Ramirez/Getty Images"
                         ]
                     }, void 0, true, {
                         fileName: "src/components/Credits.tsx",
-                        lineNumber: 40,
+                        lineNumber: 39,
+                        columnNumber: 7
+                    }, undefined),
+                    /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("li", {
+                        children: [
+                            ' ',
+                            /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("a", {
+                                href: "https://stachecast.lol/stubble.jpg",
+                                target: "_blank",
+                                rel: "noreferrer",
+                                children: "Stubble"
+                            }, void 0, false, {
+                                fileName: "src/components/Credits.tsx",
+                                lineNumber: 51,
+                                columnNumber: 9
+                            }, undefined),
+                            ": Jason Miller/Getty Images"
+                        ]
+                    }, void 0, true, {
+                        fileName: "src/components/Credits.tsx",
+                        lineNumber: 49,
                         columnNumber: 7
                     }, undefined),
                     /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("li", {
                         children: [
                             /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("a", {
-                                href: "https://imageio.forbes.com/specials-images/imageserve/6a4fe24c435f10b7de6eae0f/Philadelphia-Phillies-v-Toronto-Blue-Jays/0x0.jpg?width=960&dpr=2",
-                                children: "Short beard image"
+                                href: "https://stachecast.lol/stache.jpg",
+                                target: "_blank",
+                                rel: "noreferrer",
+                                children: "Stache"
                             }, void 0, false, {
                                 fileName: "src/components/Credits.tsx",
-                                lineNumber: 48,
+                                lineNumber: 61,
+                                columnNumber: 9
+                            }, undefined),
+                            ": Ron Vesely/Getty Images"
+                        ]
+                    }, void 0, true, {
+                        fileName: "src/components/Credits.tsx",
+                        lineNumber: 60,
+                        columnNumber: 7
+                    }, undefined),
+                    /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("li", {
+                        children: [
+                            /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("a", {
+                                href: "https://stachecast.lol/patch.jpg",
+                                target: "_blank",
+                                rel: "noreferrer",
+                                children: "Stache & patch"
+                            }, void 0, false, {
+                                fileName: "src/components/Credits.tsx",
+                                lineNumber: 71,
+                                columnNumber: 9
+                            }, undefined),
+                            ": Justin Casterline/Getty Images"
+                        ]
+                    }, void 0, true, {
+                        fileName: "src/components/Credits.tsx",
+                        lineNumber: 70,
+                        columnNumber: 7
+                    }, undefined),
+                    /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("li", {
+                        children: [
+                            /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("a", {
+                                href: "https://stachecast.lol/short-stache.jpg",
+                                target: "_blank",
+                                rel: "noreferrer",
+                                children: "Short beard & stache"
+                            }, void 0, false, {
+                                fileName: "src/components/Credits.tsx",
+                                lineNumber: 81,
+                                columnNumber: 9
+                            }, undefined),
+                            ": Orlando Ramirez/Getty Images"
+                        ]
+                    }, void 0, true, {
+                        fileName: "src/components/Credits.tsx",
+                        lineNumber: 80,
+                        columnNumber: 7
+                    }, undefined),
+                    /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("li", {
+                        children: [
+                            /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("a", {
+                                href: "https://stachecast.lol/short.jpg",
+                                target: "_blank",
+                                rel: "noreferrer",
+                                children: "Short beard"
+                            }, void 0, false, {
+                                fileName: "src/components/Credits.tsx",
+                                lineNumber: 91,
                                 columnNumber: 9
                             }, undefined),
                             ": Mark Blinch/Getty Images"
                         ]
                     }, void 0, true, {
                         fileName: "src/components/Credits.tsx",
-                        lineNumber: 47,
+                        lineNumber: 90,
                         columnNumber: 7
                     }, undefined),
                     /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("li", {
                         children: [
                             /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("a", {
-                                href: "https://www.justbaseball.com/wp-content/uploads/sites/2/2026/08/Dylan-Cease2-768x432.jpg",
-                                children: "Full beard image"
+                                href: "https://stachecast.lol/full.jpg",
+                                target: "_blank",
+                                rel: "noreferrer",
+                                children: "Full beard"
                             }, void 0, false, {
                                 fileName: "src/components/Credits.tsx",
-                                lineNumber: 54,
+                                lineNumber: 101,
                                 columnNumber: 9
                             }, undefined),
-                            ": Olivia Vanni/Getty Images"
+                            ": Brendan Sloter/Getty Images"
                         ]
                     }, void 0, true, {
                         fileName: "src/components/Credits.tsx",
-                        lineNumber: 53,
+                        lineNumber: 100,
                         columnNumber: 7
                     }, undefined),
                     /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("li", {
                         children: [
                             /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("a", {
-                                href: "https://images2.minutemediacdn.com/image/upload/c_crop,x_0,y_72,w_4059,h_2283/c_fill,w_2160,ar_16:9,f_auto,q_auto,g_auto/images%2FReutersImages%2Fmmsport%2Finside_the_blue_jays%2F01m1ke4j53mgdjm90wr8.jpg",
-                                children: "Long beard image"
+                                href: "https://stachecast.lol/long.jpg",
+                                target: "_blank",
+                                rel: "noreferrer",
+                                children: "Long beard"
                             }, void 0, false, {
                                 fileName: "src/components/Credits.tsx",
-                                lineNumber: 60,
+                                lineNumber: 111,
                                 columnNumber: 9
                             }, undefined),
-                            ": Ken Blaze-Imagn Images"
+                            ": Natalie Reid/Getty Images"
                         ]
                     }, void 0, true, {
                         fileName: "src/components/Credits.tsx",
-                        lineNumber: 59,
+                        lineNumber: 110,
+                        columnNumber: 7
+                    }, undefined),
+                    /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("li", {
+                        children: [
+                            /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("a", {
+                                href: "https://stachecast.lol/mountain.jpg",
+                                target: "_blank",
+                                rel: "noreferrer",
+                                children: "Mountain man beard"
+                            }, void 0, false, {
+                                fileName: "src/components/Credits.tsx",
+                                lineNumber: 121,
+                                columnNumber: 9
+                            }, undefined),
+                            ": Orlando Ramirez/Getty Images"
+                        ]
+                    }, void 0, true, {
+                        fileName: "src/components/Credits.tsx",
+                        lineNumber: 120,
                         columnNumber: 7
                     }, undefined),
                     /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("li", {
                         children: [
                             /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("a", {
                                 href: "https://www.instagram.com/p/DceKWgNlcj0/?img_index=2",
-                                children: "Header image"
+                                target: "_blank",
+                                rel: "noreferrer",
+                                children: "Header"
                             }, void 0, false, {
                                 fileName: "src/components/Credits.tsx",
-                                lineNumber: 66,
+                                lineNumber: 131,
                                 columnNumber: 9
                             }, undefined),
                             ": the man himself! (via Sportsnet)"
                         ]
                     }, void 0, true, {
                         fileName: "src/components/Credits.tsx",
-                        lineNumber: 65,
+                        lineNumber: 130,
                         columnNumber: 7
                     }, undefined)
                 ]
             }, void 0, true, {
                 fileName: "src/components/Credits.tsx",
-                lineNumber: 33,
+                lineNumber: 28,
                 columnNumber: 5
             }, undefined)
         ]
@@ -32770,23 +32848,56 @@ const ReleaseNotes = ()=>/*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("div", {
                     /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("li", {
                         children: [
                             /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("i", {
-                                children: "November 12, 2026:"
+                                children: "December 2, 2026"
                             }, void 0, false, {
                                 fileName: "src/components/ReleaseNotes.tsx",
                                 lineNumber: 9,
                                 columnNumber: 9
                             }, undefined),
-                            " New header, including",
-                            ' ',
-                            /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("a", {
-                                href: "https://www.sportsnet.ca/mlb/article/pretty-unbelievable-blue-jays-dylan-cease-unveils-painting-at-art-gallery-of-ontario/",
-                                children: "this painting"
-                            }, void 0, false, {
+                            ": \u2728 Version 2 \u2728",
+                            /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("ul", {
+                                children: [
+                                    /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("li", {
+                                        children: "Added 2019-2025 data (and reclassified 2026)."
+                                    }, void 0, false, {
+                                        fileName: "src/components/ReleaseNotes.tsx",
+                                        lineNumber: 11,
+                                        columnNumber: 11
+                                    }, undefined),
+                                    /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("li", {
+                                        children: "Swapped all the graph photos."
+                                    }, void 0, false, {
+                                        fileName: "src/components/ReleaseNotes.tsx",
+                                        lineNumber: 12,
+                                        columnNumber: 11
+                                    }, undefined),
+                                    /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("li", {
+                                        children: "Added a bunch of new data like Stuff+ and appearances."
+                                    }, void 0, false, {
+                                        fileName: "src/components/ReleaseNotes.tsx",
+                                        lineNumber: 13,
+                                        columnNumber: 11
+                                    }, undefined),
+                                    /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("li", {
+                                        children: "Switched from K/9 to K%. #sabermetrics"
+                                    }, void 0, false, {
+                                        fileName: "src/components/ReleaseNotes.tsx",
+                                        lineNumber: 14,
+                                        columnNumber: 11
+                                    }, undefined),
+                                    /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("li", {
+                                        children: "Velo is now calculated directly from raw Savant pitch lists."
+                                    }, void 0, false, {
+                                        fileName: "src/components/ReleaseNotes.tsx",
+                                        lineNumber: 15,
+                                        columnNumber: 11
+                                    }, undefined)
+                                ]
+                            }, void 0, true, {
                                 fileName: "src/components/ReleaseNotes.tsx",
                                 lineNumber: 10,
                                 columnNumber: 9
-                            }, undefined),
-                            "."
+                            }, undefined)
                         ]
                     }, void 0, true, {
                         fileName: "src/components/ReleaseNotes.tsx",
@@ -32796,17 +32907,100 @@ const ReleaseNotes = ()=>/*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("div", {
                     /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("li", {
                         children: [
                             /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("i", {
-                                children: "November 5, 2026"
+                                children: "November 19, 2026"
                             }, void 0, false, {
                                 fileName: "src/components/ReleaseNotes.tsx",
-                                lineNumber: 16,
+                                lineNumber: 19,
                                 columnNumber: 9
                             }, undefined),
-                            ": Hopefully 0% noticeable to everyone but me, but: refactored all the charts to avoid repeating things so much."
+                            ":",
+                            /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("ul", {
+                                children: /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("li", {
+                                    children: "Tinkered with chart display (swapped fonts, updated legend styles, etc)."
+                                }, void 0, false, {
+                                    fileName: "src/components/ReleaseNotes.tsx",
+                                    lineNumber: 21,
+                                    columnNumber: 11
+                                }, undefined)
+                            }, void 0, false, {
+                                fileName: "src/components/ReleaseNotes.tsx",
+                                lineNumber: 20,
+                                columnNumber: 9
+                            }, undefined)
                         ]
                     }, void 0, true, {
                         fileName: "src/components/ReleaseNotes.tsx",
-                        lineNumber: 15,
+                        lineNumber: 18,
+                        columnNumber: 7
+                    }, undefined),
+                    /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("li", {
+                        children: [
+                            /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("i", {
+                                children: "November 12, 2026"
+                            }, void 0, false, {
+                                fileName: "src/components/ReleaseNotes.tsx",
+                                lineNumber: 28,
+                                columnNumber: 9
+                            }, undefined),
+                            ":",
+                            /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("ul", {
+                                children: /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("li", {
+                                    children: [
+                                        "New header, including",
+                                        ' ',
+                                        /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("a", {
+                                            href: "https://www.sportsnet.ca/mlb/article/pretty-unbelievable-blue-jays-dylan-cease-unveils-painting-at-art-gallery-of-ontario/",
+                                            children: "this painting"
+                                        }, void 0, false, {
+                                            fileName: "src/components/ReleaseNotes.tsx",
+                                            lineNumber: 32,
+                                            columnNumber: 13
+                                        }, undefined),
+                                        "."
+                                    ]
+                                }, void 0, true, {
+                                    fileName: "src/components/ReleaseNotes.tsx",
+                                    lineNumber: 30,
+                                    columnNumber: 11
+                                }, undefined)
+                            }, void 0, false, {
+                                fileName: "src/components/ReleaseNotes.tsx",
+                                lineNumber: 29,
+                                columnNumber: 9
+                            }, undefined)
+                        ]
+                    }, void 0, true, {
+                        fileName: "src/components/ReleaseNotes.tsx",
+                        lineNumber: 27,
+                        columnNumber: 7
+                    }, undefined),
+                    /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("li", {
+                        children: [
+                            /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("i", {
+                                children: "November 5, 2026"
+                            }, void 0, false, {
+                                fileName: "src/components/ReleaseNotes.tsx",
+                                lineNumber: 40,
+                                columnNumber: 9
+                            }, undefined),
+                            ":",
+                            /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("ul", {
+                                children: /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("li", {
+                                    children: "Hopefully 0% noticeable to everyone but me, but: refactored all the charts to avoid repeating things so much."
+                                }, void 0, false, {
+                                    fileName: "src/components/ReleaseNotes.tsx",
+                                    lineNumber: 42,
+                                    columnNumber: 11
+                                }, undefined)
+                            }, void 0, false, {
+                                fileName: "src/components/ReleaseNotes.tsx",
+                                lineNumber: 41,
+                                columnNumber: 9
+                            }, undefined)
+                        ]
+                    }, void 0, true, {
+                        fileName: "src/components/ReleaseNotes.tsx",
+                        lineNumber: 39,
                         columnNumber: 7
                     }, undefined),
                     /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("li", {
@@ -32815,14 +33009,27 @@ const ReleaseNotes = ()=>/*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("div", {
                                 children: "November 2, 2026"
                             }, void 0, false, {
                                 fileName: "src/components/ReleaseNotes.tsx",
-                                lineNumber: 20,
+                                lineNumber: 49,
                                 columnNumber: 9
                             }, undefined),
-                            ": Moved credits into credits page and increased footer text size."
+                            ":",
+                            /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("ul", {
+                                children: /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("li", {
+                                    children: "Moved credits into credits page and increased footer text size."
+                                }, void 0, false, {
+                                    fileName: "src/components/ReleaseNotes.tsx",
+                                    lineNumber: 51,
+                                    columnNumber: 11
+                                }, undefined)
+                            }, void 0, false, {
+                                fileName: "src/components/ReleaseNotes.tsx",
+                                lineNumber: 50,
+                                columnNumber: 9
+                            }, undefined)
                         ]
                     }, void 0, true, {
                         fileName: "src/components/ReleaseNotes.tsx",
-                        lineNumber: 19,
+                        lineNumber: 48,
                         columnNumber: 7
                     }, undefined),
                     /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("li", {
@@ -32831,7 +33038,7 @@ const ReleaseNotes = ()=>/*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("div", {
                                 children: "October 27, 2026"
                             }, void 0, false, {
                                 fileName: "src/components/ReleaseNotes.tsx",
-                                lineNumber: 24,
+                                lineNumber: 57,
                                 columnNumber: 9
                             }, undefined),
                             ":",
@@ -32841,7 +33048,7 @@ const ReleaseNotes = ()=>/*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("div", {
                                         children: "Fixed game score chart data (the max values for \u201Cfull\u201D and \u201Clong\u201D were reversed)."
                                     }, void 0, false, {
                                         fileName: "src/components/ReleaseNotes.tsx",
-                                        lineNumber: 26,
+                                        lineNumber: 59,
                                         columnNumber: 11
                                     }, undefined),
                                     /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("li", {
@@ -32852,33 +33059,33 @@ const ReleaseNotes = ()=>/*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("div", {
                                                 children: "photo credits"
                                             }, void 0, false, {
                                                 fileName: "src/components/ReleaseNotes.tsx",
-                                                lineNumber: 31,
+                                                lineNumber: 64,
                                                 columnNumber: 19
                                             }, undefined),
                                             " and release notes."
                                         ]
                                     }, void 0, true, {
                                         fileName: "src/components/ReleaseNotes.tsx",
-                                        lineNumber: 30,
+                                        lineNumber: 63,
                                         columnNumber: 11
                                     }, undefined),
                                     /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("li", {
                                         children: "Switched to using a dynamically-generated data file rather than hardcoded data in the graphs."
                                     }, void 0, false, {
                                         fileName: "src/components/ReleaseNotes.tsx",
-                                        lineNumber: 33,
+                                        lineNumber: 66,
                                         columnNumber: 11
                                     }, undefined)
                                 ]
                             }, void 0, true, {
                                 fileName: "src/components/ReleaseNotes.tsx",
-                                lineNumber: 25,
+                                lineNumber: 58,
                                 columnNumber: 9
                             }, undefined)
                         ]
                     }, void 0, true, {
                         fileName: "src/components/ReleaseNotes.tsx",
-                        lineNumber: 23,
+                        lineNumber: 56,
                         columnNumber: 7
                     }, undefined),
                     /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("li", {
@@ -32887,7 +33094,7 @@ const ReleaseNotes = ()=>/*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("div", {
                                 children: "September 19, 2026"
                             }, void 0, false, {
                                 fileName: "src/components/ReleaseNotes.tsx",
-                                lineNumber: 40,
+                                lineNumber: 73,
                                 columnNumber: 9
                             }, undefined),
                             ":",
@@ -32902,33 +33109,33 @@ const ReleaseNotes = ()=>/*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("div", {
                                                 children: "Sept 18 start"
                                             }, void 0, false, {
                                                 fileName: "src/components/ReleaseNotes.tsx",
-                                                lineNumber: 44,
+                                                lineNumber: 77,
                                                 columnNumber: 13
                                             }, undefined),
                                             "."
                                         ]
                                     }, void 0, true, {
                                         fileName: "src/components/ReleaseNotes.tsx",
-                                        lineNumber: 42,
+                                        lineNumber: 75,
                                         columnNumber: 11
                                     }, undefined),
                                     /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("li", {
                                         children: "Fixed an error with June 16 data (recalculated averages)."
                                     }, void 0, false, {
                                         fileName: "src/components/ReleaseNotes.tsx",
-                                        lineNumber: 49,
+                                        lineNumber: 82,
                                         columnNumber: 11
                                     }, undefined)
                                 ]
                             }, void 0, true, {
                                 fileName: "src/components/ReleaseNotes.tsx",
-                                lineNumber: 41,
+                                lineNumber: 74,
                                 columnNumber: 9
                             }, undefined)
                         ]
                     }, void 0, true, {
                         fileName: "src/components/ReleaseNotes.tsx",
-                        lineNumber: 39,
+                        lineNumber: 72,
                         columnNumber: 7
                     }, undefined),
                     /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("li", {
@@ -32937,24 +33144,39 @@ const ReleaseNotes = ()=>/*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("div", {
                                 children: "September 14, 2026"
                             }, void 0, false, {
                                 fileName: "src/components/ReleaseNotes.tsx",
-                                lineNumber: 53,
+                                lineNumber: 86,
                                 columnNumber: 9
                             }, undefined),
-                            ": Added",
-                            ' ',
-                            /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("a", {
-                                href: "https://www.baseball-reference.com/boxes/TOR/TOR202609130.shtml",
-                                children: "Sept 13 start"
+                            ":",
+                            /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("ul", {
+                                children: /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("li", {
+                                    children: [
+                                        "Added",
+                                        ' ',
+                                        /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("a", {
+                                            href: "https://www.baseball-reference.com/boxes/TOR/TOR202609130.shtml",
+                                            children: "Sept 13 start"
+                                        }, void 0, false, {
+                                            fileName: "src/components/ReleaseNotes.tsx",
+                                            lineNumber: 90,
+                                            columnNumber: 13
+                                        }, undefined),
+                                        "."
+                                    ]
+                                }, void 0, true, {
+                                    fileName: "src/components/ReleaseNotes.tsx",
+                                    lineNumber: 88,
+                                    columnNumber: 11
+                                }, undefined)
                             }, void 0, false, {
                                 fileName: "src/components/ReleaseNotes.tsx",
-                                lineNumber: 54,
+                                lineNumber: 87,
                                 columnNumber: 9
-                            }, undefined),
-                            "."
+                            }, undefined)
                         ]
                     }, void 0, true, {
                         fileName: "src/components/ReleaseNotes.tsx",
-                        lineNumber: 52,
+                        lineNumber: 85,
                         columnNumber: 7
                     }, undefined),
                     /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("li", {
@@ -32963,14 +33185,14 @@ const ReleaseNotes = ()=>/*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("div", {
                                 children: "September 13, 2026"
                             }, void 0, false, {
                                 fileName: "src/components/ReleaseNotes.tsx",
-                                lineNumber: 60,
+                                lineNumber: 98,
                                 columnNumber: 9
                             }, undefined),
                             ": Initial release \uD83C\uDF89"
                         ]
                     }, void 0, true, {
                         fileName: "src/components/ReleaseNotes.tsx",
-                        lineNumber: 59,
+                        lineNumber: 97,
                         columnNumber: 7
                     }, undefined)
                 ]
@@ -33007,207 +33229,683 @@ parcelHelpers.defineInteropFlag(exports);
 parcelHelpers.export(exports, "Home", ()=>Home);
 var _jsxDevRuntime = require("react/jsx-dev-runtime");
 var _reactRouterDom = require("react-router-dom");
-var _common = require("../data/common");
-var _chartData = require("../data/chartData");
+var _newChartData = require("../data/newChartData");
+var _averagesFull = require("../data/averages-full");
+var _fangraphs = require("../data/fangraphs");
+var _velocities = require("../data/velocities");
 var _barChart = require("./charts/BarChart");
+var _stacheOnlyJpg = require("url:../assets/v2-graph/stache-only.jpg");
+var _stacheOnlyJpgDefault = parcelHelpers.interopDefault(_stacheOnlyJpg);
+var _patchJpg = require("url:../assets/v2-graph/patch.jpg");
+var _patchJpgDefault = parcelHelpers.interopDefault(_patchJpg);
+var _stubbleStacheJpg = require("url:../assets/v2-graph/stubble-stache.jpg");
+var _stubbleStacheJpgDefault = parcelHelpers.interopDefault(_stubbleStacheJpg);
+var _fullNewJpg = require("url:../assets/v2-graph/full-new.jpg");
+var _fullNewJpgDefault = parcelHelpers.interopDefault(_fullNewJpg);
+var _longNewJpg = require("url:../assets/v2-graph/long-new.jpg");
+var _longNewJpgDefault = parcelHelpers.interopDefault(_longNewJpg);
+var _shortStacheJpg = require("url:../assets/v2-graph/short-stache.jpg");
+var _shortStacheJpgDefault = parcelHelpers.interopDefault(_shortStacheJpg);
+var _mountainJpg = require("url:../assets/v2-graph/mountain.jpg");
+var _mountainJpgDefault = parcelHelpers.interopDefault(_mountainJpg);
+var _muttonchopsJpg = require("url:../assets/muttonchops.jpg");
+var _muttonchopsJpgDefault = parcelHelpers.interopDefault(_muttonchopsJpg);
+var _wolverineJpg = require("url:../assets/wolverine.jpg");
+var _wolverineJpgDefault = parcelHelpers.interopDefault(_wolverineJpg);
+var _lemmyJpg = require("url:../assets/lemmy.jpg");
+var _lemmyJpgDefault = parcelHelpers.interopDefault(_lemmyJpg);
+var _screenReaderTable = require("./ScreenReaderTable");
 const Home = ()=>{
-    const { velo, breaking, gameScore, k9 } = (0, _common.chartConfig);
+    const { appearances, breaking, gameScore, kPercentage, stuffPlus, velo } = (0, _newChartData.newChartConfig);
     return /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("div", {
+        className: "alt-home",
         children: [
             /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("p", {
                 children: [
-                    "On September 7, Dylan Cease\u2019s",
-                    ' ',
-                    /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("a", {
-                        href: "https://baseballsavant.mlb.com/player-scroll/game?gamePk=824958&player_id=656302",
-                        children: "velocity was down"
+                    "Baseball has a rich history of analysis. These days, we can examine just about every detail of a player or a game: what\u2019s the average launch angle on Yordan Alvarez\u2019s home runs?",
+                    /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("sup", {
+                        children: /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("a", {
+                            href: "#ref1",
+                            id: "note1",
+                            children: "1"
+                        }, void 0, false, {
+                            fileName: "src/components/Home.tsx",
+                            lineNumber: 45,
+                            columnNumber: 11
+                        }, undefined)
                     }, void 0, false, {
                         fileName: "src/components/Home.tsx",
-                        lineNumber: 19,
+                        lineNumber: 44,
                         columnNumber: 9
                     }, undefined),
                     ' ',
-                    "and, for the first time in awhile,",
-                    ' ',
-                    /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("a", {
-                        href: "./cease-sept7.jpg",
-                        children: "so was his facial hair"
+                    "Do left-handed pitchers throw their fastballs better in the daytime or at night?",
+                    /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("sup", {
+                        children: /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("a", {
+                            href: "#ref2",
+                            id: "note2",
+                            children: "2"
+                        }, void 0, false, {
+                            fileName: "src/components/Home.tsx",
+                            lineNumber: 52,
+                            columnNumber: 11
+                        }, undefined)
                     }, void 0, false, {
                         fileName: "src/components/Home.tsx",
-                        lineNumber: 23,
-                        columnNumber: 9
-                    }, undefined),
-                    " (compare that to his ",
-                    /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("a", {
-                        href: "./cease-sept2.jpg",
-                        children: "previous start"
-                    }, void 0, false, {
-                        fileName: "src/components/Home.tsx",
-                        lineNumber: 24,
-                        columnNumber: 13
-                    }, undefined),
-                    "). What this website asks is: are those things related?"
-                ]
-            }, void 0, true, {
-                fileName: "src/components/Home.tsx",
-                lineNumber: 17,
-                columnNumber: 7
-            }, undefined),
-            /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("div", {
-                className: "chart-container",
-                children: [
-                    /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("p", {
-                        children: "In 2026, Cease\u2019s velo is loosely inversely related to the amount of hair on his face, though the stache does better than the short beard on average."
-                    }, void 0, false, {
-                        fileName: "src/components/Home.tsx",
-                        lineNumber: 28,
-                        columnNumber: 9
-                    }, undefined),
-                    /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)((0, _barChart.BarChart), {
-                        ariaLabel: velo.title,
-                        data: (0, _chartData.veloData),
-                        legendXMin: velo.legendXMin,
-                        title: velo.title
-                    }, void 0, false, {
-                        fileName: "src/components/Home.tsx",
-                        lineNumber: 33,
-                        columnNumber: 9
-                    }, undefined),
-                    /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("p", {
-                        children: "(Tap or click the legend to turn datasets on/off, and tap or hover on individual bars for numbers.)"
-                    }, void 0, false, {
-                        fileName: "src/components/Home.tsx",
-                        lineNumber: 39,
-                        columnNumber: 9
-                    }, undefined),
-                    /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)((0, _barChart.BarChart), {
-                        ariaLabel: breaking.title,
-                        data: (0, _chartData.breakingVeloData),
-                        title: breaking.title,
-                        customClassName: "breaking"
-                    }, void 0, false, {
-                        fileName: "src/components/Home.tsx",
-                        lineNumber: 43,
-                        columnNumber: 9
-                    }, undefined),
-                    /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("p", {
-                        children: [
-                            "Cease achieves higher game scores with a full beard, though, and all of his best games by game score (",
-                            /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("a", {
-                                href: "https://www.mlb.com/bluejays/video/dylan-cease-take-no-hitter-into-7th-in-blue-jays-win",
-                                children: "a no-hit bid into the 7th"
-                            }, void 0, false, {
-                                fileName: "src/components/Home.tsx",
-                                lineNumber: 52,
-                                columnNumber: 11
-                            }, undefined),
-                            ",",
-                            ' ',
-                            /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("a", {
-                                href: "https://www.mlb.com/video/dylan-cease-flirts-with-no-hitter-in-blue-jays-win",
-                                children: "a no-hit bid into the 9th"
-                            }, void 0, false, {
-                                fileName: "src/components/Home.tsx",
-                                lineNumber: 56,
-                                columnNumber: 11
-                            }, undefined),
-                            ", and",
-                            ' ',
-                            /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("a", {
-                                href: "https://www.mlb.com/news/dylan-cease-pitches-complete-game-shutout-al-cy-young-award-case ",
-                                children: "a CG shutout"
-                            }, void 0, false, {
-                                fileName: "src/components/Home.tsx",
-                                lineNumber: 60,
-                                columnNumber: 11
-                            }, undefined),
-                            ") were on full-beard or long-beard outings."
-                        ]
-                    }, void 0, true, {
-                        fileName: "src/components/Home.tsx",
-                        lineNumber: 49,
-                        columnNumber: 9
-                    }, undefined),
-                    /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)((0, _barChart.BarChart), {
-                        ariaLabel: gameScore.title,
-                        data: (0, _chartData.gameScoreData),
-                        title: gameScore.title,
-                        legendXMin: gameScore.legendXMin
-                    }, void 0, false, {
-                        fileName: "src/components/Home.tsx",
-                        lineNumber: 68,
-                        columnNumber: 9
-                    }, undefined),
-                    /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("p", {
-                        children: [
-                            "His strikeouts follow the velo trend a little more, but they\u2019re highest with the short beard. (",
-                            /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("em", {
-                                children: "Really"
-                            }, void 0, false, {
-                                fileName: "src/components/Home.tsx",
-                                lineNumber: 76,
-                                columnNumber: 42
-                            }, undefined),
-                            " small sample size, though: only 4 starts in 2026 with this beard type)"
-                        ]
-                    }, void 0, true, {
-                        fileName: "src/components/Home.tsx",
-                        lineNumber: 74,
-                        columnNumber: 9
-                    }, undefined),
-                    /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)((0, _barChart.BarChart), {
-                        ariaLabel: k9.title,
-                        data: (0, _chartData.k9data),
-                        title: k9.title,
-                        legendXMin: k9.legendXMin,
-                        showLegend: false
-                    }, void 0, false, {
-                        fileName: "src/components/Home.tsx",
-                        lineNumber: 79,
+                        lineNumber: 51,
                         columnNumber: 9
                     }, undefined)
                 ]
             }, void 0, true, {
                 fileName: "src/components/Home.tsx",
-                lineNumber: 27,
+                lineNumber: 40,
                 columnNumber: 7
             }, undefined),
             /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("p", {
                 children: [
-                    "Can we conclude anything from this? Perhaps we still need more data...",
-                    ' ',
-                    /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("a", {
-                        href: "https://en.wikipedia.org/wiki/List_of_facial_hairstyles",
-                        children: "let\u2019s get cracking, Dylan."
+                    "By all of the metrics available to us, it\u2019s obvious that the Blue Jays\u2019 Dylan Cease is ",
+                    /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("em", {
+                        children: "really"
                     }, void 0, false, {
                         fileName: "src/components/Home.tsx",
-                        lineNumber: 89,
+                        lineNumber: 59,
+                        columnNumber: 36
+                    }, undefined),
+                    " good. He strikes guys out consistently, he throws hard, he\u2019s finished second in Cy Young voting twice. But there\u2019s still one thing those numbers can\u2019t quantify..."
+                ]
+            }, void 0, true, {
+                fileName: "src/components/Home.tsx",
+                lineNumber: 57,
+                columnNumber: 7
+            }, undefined),
+            /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("div", {
+                className: "intro-images",
+                children: [
+                    /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("img", {
+                        src: (0, _stacheOnlyJpgDefault.default),
+                        alt: "Dylan Cease with a mustache"
+                    }, void 0, false, {
+                        fileName: "src/components/Home.tsx",
+                        lineNumber: 65,
+                        columnNumber: 9
+                    }, undefined),
+                    /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("img", {
+                        src: (0, _longNewJpgDefault.default),
+                        alt: "Dylan Cease with a beard"
+                    }, void 0, false, {
+                        fileName: "src/components/Home.tsx",
+                        lineNumber: 66,
+                        columnNumber: 9
+                    }, undefined),
+                    /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("img", {
+                        src: (0, _stubbleStacheJpgDefault.default),
+                        alt: "Dylan Cease with a mustache and some stubble"
+                    }, void 0, false, {
+                        fileName: "src/components/Home.tsx",
+                        lineNumber: 67,
+                        columnNumber: 9
+                    }, undefined),
+                    /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("img", {
+                        src: (0, _mountainJpgDefault.default),
+                        alt: "Dylan Cease with a long beard"
+                    }, void 0, false, {
+                        fileName: "src/components/Home.tsx",
+                        lineNumber: 71,
+                        columnNumber: 9
+                    }, undefined),
+                    /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("img", {
+                        src: (0, _shortStacheJpgDefault.default),
+                        alt: "Dylan Cease with a long stache and a shorter beard"
+                    }, void 0, false, {
+                        fileName: "src/components/Home.tsx",
+                        lineNumber: 73,
+                        columnNumber: 9
+                    }, undefined),
+                    /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("img", {
+                        src: (0, _patchJpgDefault.default),
+                        alt: "Dylan Cease with a mustache and a soul patch"
+                    }, void 0, false, {
+                        fileName: "src/components/Home.tsx",
+                        lineNumber: 77,
+                        columnNumber: 9
+                    }, undefined),
+                    /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("img", {
+                        src: (0, _fullNewJpgDefault.default),
+                        className: "mobile-hidden",
+                        alt: "Dylan Cease with a beard"
+                    }, void 0, false, {
+                        fileName: "src/components/Home.tsx",
+                        lineNumber: 78,
                         columnNumber: 9
                     }, undefined)
                 ]
             }, void 0, true, {
                 fileName: "src/components/Home.tsx",
-                lineNumber: 87,
+                lineNumber: 64,
+                columnNumber: 7
+            }, undefined),
+            /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("p", {
+                children: [
+                    "Over his 8 seasons in Major League Baseball, Dylan Cease has sported an impressive range of facial hair styles, including the classic old-timey \u2019stache and a beard reminiscent of many people\u2019s COVID quarantine looks. He\u2019s even been clean shaven (",
+                    /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("a", {
+                        href: "https://www.tiktok.com/@padres/video/7493972444055899438",
+                        children: "to much fanfare"
+                    }, void 0, false, {
+                        fileName: "src/components/Home.tsx",
+                        lineNumber: 90,
+                        columnNumber: 9
+                    }, undefined),
+                    "). But which one of these yields the best ",
+                    /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("em", {
+                        children: "results"
+                    }, void 0, false, {
+                        fileName: "src/components/Home.tsx",
+                        lineNumber: 93,
+                        columnNumber: 51
+                    }, undefined),
+                    "? Does he pitch better with the \u2019stache or without it? Could those Cy Young campaigns have ended differently if he had left the razor alone? It\u2019s time to find out."
+                ]
+            }, void 0, true, {
+                fileName: "src/components/Home.tsx",
+                lineNumber: 85,
                 columnNumber: 7
             }, undefined),
             /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("hr", {}, void 0, false, {
                 fileName: "src/components/Home.tsx",
-                lineNumber: 93,
+                lineNumber: 98,
+                columnNumber: 7
+            }, undefined),
+            /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("div", {
+                className: "chart-container-v2",
+                children: [
+                    /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)((0, _barChart.BarChart), {
+                        ariaLabel: kPercentage.title,
+                        data: (0, _newChartData.kPercentageData),
+                        labelImagesSources: (0, _newChartData.newLabelImagesSources),
+                        title: kPercentage.title,
+                        showLegend: false,
+                        legendXMin: kPercentage.legendXMin
+                    }, void 0, false, {
+                        fileName: "src/components/Home.tsx",
+                        lineNumber: 100,
+                        columnNumber: 9
+                    }, undefined),
+                    /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)((0, _screenReaderTable.ScreenReaderTable), {
+                        caption: kPercentage.title,
+                        data: [
+                            {
+                                name: 'K%',
+                                values: (0, _averagesFull.averages)['K%']
+                            }
+                        ]
+                    }, void 0, false, {
+                        fileName: "src/components/Home.tsx",
+                        lineNumber: 108,
+                        columnNumber: 9
+                    }, undefined),
+                    /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("p", {
+                        children: [
+                            "If we look at Cease\u2019s strikeout rate , it\u2019s obvious that having little to no facial hair is a poor choice. Strikeouts tick way up once the \u2019stache appears on the scene, and stay up. (Interestingly, the",
+                            ' ',
+                            /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("a", {
+                                href: "https://stachecast.lol/mountain2.jpg",
+                                target: "_blank",
+                                rel: "noreferrer",
+                                children: "extremely long beard"
+                            }, void 0, false, {
+                                fileName: "src/components/Home.tsx",
+                                lineNumber: 117,
+                                columnNumber: 11
+                            }, undefined),
+                            ' ',
+                            "does best here... I can\u2019t explain this.)"
+                        ]
+                    }, void 0, true, {
+                        fileName: "src/components/Home.tsx",
+                        lineNumber: 112,
+                        columnNumber: 9
+                    }, undefined),
+                    /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("p", {
+                        children: [
+                            "By Bill James\u2019",
+                            ' ',
+                            /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("a", {
+                                href: "https://www.baseball-reference.com/glossary/game-score/",
+                                children: "Game Score"
+                            }, void 0, false, {
+                                fileName: "src/components/Home.tsx",
+                                lineNumber: 128,
+                                columnNumber: 11
+                            }, undefined),
+                            ", the longer-but-not-longest beard does best both by average and",
+                            ' ',
+                            /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("a", {
+                                href: "https://www.baseball-reference.com/boxes/BOS/BOS202607250.shtml",
+                                children: "highest score"
+                            }, void 0, false, {
+                                fileName: "src/components/Home.tsx",
+                                lineNumber: 132,
+                                columnNumber: 11
+                            }, undefined),
+                            ":"
+                        ]
+                    }, void 0, true, {
+                        fileName: "src/components/Home.tsx",
+                        lineNumber: 126,
+                        columnNumber: 9
+                    }, undefined),
+                    /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)((0, _barChart.BarChart), {
+                        ariaLabel: gameScore.title,
+                        data: (0, _newChartData.gameScoreData),
+                        legendXMin: gameScore.legendXMin,
+                        labelImagesSources: (0, _newChartData.newLabelImagesSources),
+                        title: gameScore.title
+                    }, void 0, false, {
+                        fileName: "src/components/Home.tsx",
+                        lineNumber: 137,
+                        columnNumber: 9
+                    }, undefined),
+                    /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)((0, _screenReaderTable.ScreenReaderTable), {
+                        caption: gameScore.title,
+                        data: [
+                            {
+                                name: 'Average',
+                                values: (0, _averagesFull.averages)['Game score']
+                            },
+                            {
+                                name: 'Highest',
+                                values: (0, _averagesFull.averages)['Game score max']
+                            }
+                        ]
+                    }, void 0, false, {
+                        fileName: "src/components/Home.tsx",
+                        lineNumber: 144,
+                        columnNumber: 9
+                    }, undefined),
+                    /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("p", {
+                        children: [
+                            "This makes sense: in 2026, some of Cease\u2019s best games were long-beard outings, including a",
+                            ' ',
+                            /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("a", {
+                                href: "https://www.mlb.com/news/dylan-cease-pitches-complete-game-shutout-al-cy-young-award-case",
+                                target: "_blank",
+                                rel: "noreferrer",
+                                children: "complete game shutout"
+                            }, void 0, false, {
+                                fileName: "src/components/Home.tsx",
+                                lineNumber: 154,
+                                columnNumber: 11
+                            }, undefined),
+                            ' ',
+                            "and two no-hit bids that lasted into the 7th or later."
+                        ]
+                    }, void 0, true, {
+                        fileName: "src/components/Home.tsx",
+                        lineNumber: 151,
+                        columnNumber: 9
+                    }, undefined),
+                    /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("p", {
+                        children: [
+                            "By FanGraphs\u2019 ",
+                            /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("s", {
+                                children: "Scruff+"
+                            }, void 0, false, {
+                                fileName: "src/components/Home.tsx",
+                                lineNumber: 164,
+                                columnNumber: 31
+                            }, undefined),
+                            ", sorry,",
+                            ' ',
+                            /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("a", {
+                                href: "https://library.fangraphs.com/pitching/stuff-location-and-pitching-primer/",
+                                children: "Stuff+"
+                            }, void 0, false, {
+                                fileName: "src/components/Home.tsx",
+                                lineNumber: 165,
+                                columnNumber: 11
+                            }, undefined),
+                            ", all of the \u2019stache styles and that longer beard all do pretty well, although they are once again slightly beaten by the really unruly beard. (Seriously, what\u2019s going on with that?)"
+                        ]
+                    }, void 0, true, {
+                        fileName: "src/components/Home.tsx",
+                        lineNumber: 163,
+                        columnNumber: 9
+                    }, undefined),
+                    /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)((0, _barChart.BarChart), {
+                        ariaLabel: stuffPlus.title,
+                        data: (0, _newChartData.stuffPlusData),
+                        labelImagesSources: (0, _newChartData.newLabelImagesSources),
+                        title: stuffPlus.title,
+                        showLegend: false,
+                        legendXMin: stuffPlus.legendXMin
+                    }, void 0, false, {
+                        fileName: "src/components/Home.tsx",
+                        lineNumber: 172,
+                        columnNumber: 9
+                    }, undefined),
+                    /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)((0, _screenReaderTable.ScreenReaderTable), {
+                        caption: stuffPlus.title,
+                        data: [
+                            {
+                                name: 'Stuff+',
+                                values: (0, _fangraphs.stuffs)
+                            }
+                        ]
+                    }, void 0, false, {
+                        fileName: "src/components/Home.tsx",
+                        lineNumber: 180,
+                        columnNumber: 9
+                    }, undefined),
+                    /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("p", {
+                        children: "Not looking great for \u201Cclean shaven\u201D so far, either."
+                    }, void 0, false, {
+                        fileName: "src/components/Home.tsx",
+                        lineNumber: 184,
+                        columnNumber: 9
+                    }, undefined),
+                    /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("p", {
+                        children: "Pitch velo, however, makes things a little less obvious... "
+                    }, void 0, false, {
+                        fileName: "src/components/Home.tsx",
+                        lineNumber: 185,
+                        columnNumber: 9
+                    }, undefined),
+                    /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)((0, _barChart.BarChart), {
+                        ariaLabel: velo.title,
+                        data: (0, _newChartData.veloData),
+                        legendXMin: velo.legendXMin,
+                        labelImagesSources: (0, _newChartData.newLabelImagesSources),
+                        title: velo.title
+                    }, void 0, false, {
+                        fileName: "src/components/Home.tsx",
+                        lineNumber: 186,
+                        columnNumber: 9
+                    }, undefined),
+                    /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)((0, _screenReaderTable.ScreenReaderTable), {
+                        caption: velo.title,
+                        data: [
+                            {
+                                name: 'Four-seam',
+                                values: (0, _averagesFull.averages)['4 seam']
+                            },
+                            {
+                                name: 'Sinker',
+                                values: (0, _averagesFull.averages)['Sinker']
+                            }
+                        ]
+                    }, void 0, false, {
+                        fileName: "src/components/Home.tsx",
+                        lineNumber: 193,
+                        columnNumber: 9
+                    }, undefined),
+                    /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)((0, _barChart.BarChart), {
+                        ariaLabel: breaking.title,
+                        data: (0, _newChartData.breakingVeloData),
+                        labelImagesSources: (0, _newChartData.newLabelImagesSources),
+                        title: breaking.title
+                    }, void 0, false, {
+                        fileName: "src/components/Home.tsx",
+                        lineNumber: 200,
+                        columnNumber: 9
+                    }, undefined),
+                    /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)((0, _screenReaderTable.ScreenReaderTable), {
+                        caption: breaking.title,
+                        data: [
+                            {
+                                name: 'Slider',
+                                values: (0, _averagesFull.averages)['Slider']
+                            },
+                            {
+                                name: 'Sweeper',
+                                values: (0, _averagesFull.averages)['Sweeper']
+                            },
+                            {
+                                name: 'Knuckle curve',
+                                values: (0, _averagesFull.averages)['Knuckle curve']
+                            }
+                        ]
+                    }, void 0, false, {
+                        fileName: "src/components/Home.tsx",
+                        lineNumber: 206,
+                        columnNumber: 9
+                    }, undefined),
+                    /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("p", {
+                        children: "Turns out that being clean shaven is not bad for Cease in the velo department\u2014the four-seamer is about as fast as it gets in those appearances. But the \u2019stache-n-patch look is coming out pretty well across all our metrics so far: the hardest slider, the hardest four-seamer, nearly the best Stuff+..."
+                    }, void 0, false, {
+                        fileName: "src/components/Home.tsx",
+                        lineNumber: 214,
+                        columnNumber: 9
+                    }, undefined),
+                    /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("p", {
+                        children: [
+                            "Of course, when doing rigorous shavermetric analysis, it\u2019s also very important to know the sample sizes you\u2019re working with.",
+                            ' '
+                        ]
+                    }, void 0, true, {
+                        fileName: "src/components/Home.tsx",
+                        lineNumber: 221,
+                        columnNumber: 9
+                    }, undefined),
+                    /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)((0, _barChart.BarChart), {
+                        ariaLabel: appearances.title,
+                        data: (0, _newChartData.occurrenceData),
+                        labelImagesSources: (0, _newChartData.newLabelImagesSources),
+                        title: appearances.title,
+                        showLegend: false
+                    }, void 0, false, {
+                        fileName: "src/components/Home.tsx",
+                        lineNumber: 226,
+                        columnNumber: 9
+                    }, undefined),
+                    /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)((0, _screenReaderTable.ScreenReaderTable), {
+                        caption: appearances.title,
+                        data: [
+                            {
+                                name: 'Appearances',
+                                values: (0, _velocities.starts)
+                            }
+                        ]
+                    }, void 0, false, {
+                        fileName: "src/components/Home.tsx",
+                        lineNumber: 233,
+                        columnNumber: 9
+                    }, undefined)
+                ]
+            }, void 0, true, {
+                fileName: "src/components/Home.tsx",
+                lineNumber: 99,
+                columnNumber: 7
+            }, undefined),
+            /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("p", {
+                children: [
+                    "We\u2019re looking at ",
+                    (0, _newChartData.totalStarts),
+                    " appearances over 8 seasons, and the \u2019stache styles make up the majority of those\u2014Cease is clean-shaven by far the least often of any style, which explains why it freaked the Padres out so much."
+                ]
+            }, void 0, true, {
+                fileName: "src/components/Home.tsx",
+                lineNumber: 238,
+                columnNumber: 7
+            }, undefined),
+            /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("p", {
+                children: "So, after all this, what can we conclude?"
+            }, void 0, false, {
+                fileName: "src/components/Home.tsx",
+                lineNumber: 244,
+                columnNumber: 7
+            }, undefined),
+            /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("p", {
+                children: [
+                    "As we\u2019ve seen, the \u2019stache & patch performs very respectably on many metrics, including velocity and ",
+                    /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("em", {
+                        children: "stuff"
+                    }, void 0, false, {
+                        fileName: "src/components/Home.tsx",
+                        lineNumber: 247,
+                        columnNumber: 49
+                    }, undefined),
+                    "; it makes sense that Cease returns to that well so often. It\u2019s working."
+                ]
+            }, void 0, true, {
+                fileName: "src/components/Home.tsx",
+                lineNumber: 245,
+                columnNumber: 7
+            }, undefined),
+            /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("p", {
+                children: "On the other hand, the respectably-long beard outdoes everything else on things like high strikeout rate and generally going deep into a game."
+            }, void 0, false, {
+                fileName: "src/components/Home.tsx",
+                lineNumber: 250,
+                columnNumber: 7
+            }, undefined),
+            /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("p", {
+                children: [
+                    ' ',
+                    "So, if a certain variably-hirsute pitcher is reading this: if you want the best of both worlds, there might be one as-yet-untested option that lets you have your cake and eat it too..."
+                ]
+            }, void 0, true, {
+                fileName: "src/components/Home.tsx",
+                lineNumber: 254,
+                columnNumber: 7
+            }, undefined),
+            /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("div", {
+                className: "intro-images",
+                children: [
+                    /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("img", {
+                        src: (0, _wolverineJpgDefault.default),
+                        alt: "Hugh Jackman as Wolverine with mutton chops"
+                    }, void 0, false, {
+                        fileName: "src/components/Home.tsx",
+                        lineNumber: 261,
+                        columnNumber: 9
+                    }, undefined),
+                    /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("img", {
+                        className: "mobile-hidden",
+                        src: (0, _muttonchopsJpgDefault.default),
+                        alt: "A colourized photo of a Victorian man with mutton chops and a mustache"
+                    }, void 0, false, {
+                        fileName: "src/components/Home.tsx",
+                        lineNumber: 265,
+                        columnNumber: 9
+                    }, undefined),
+                    /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("img", {
+                        src: (0, _lemmyJpgDefault.default),
+                        alt: "Lemmy with mutton chops"
+                    }, void 0, false, {
+                        fileName: "src/components/Home.tsx",
+                        lineNumber: 270,
+                        columnNumber: 9
+                    }, undefined)
+                ]
+            }, void 0, true, {
+                fileName: "src/components/Home.tsx",
+                lineNumber: 260,
+                columnNumber: 7
+            }, undefined),
+            /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("p", {
+                children: "I\u2019m just saying, the 2027 Cy Young is within your reach. Think about it. \u26BE\uFE0F"
+            }, void 0, false, {
+                fileName: "src/components/Home.tsx",
+                lineNumber: 272,
+                columnNumber: 7
+            }, undefined),
+            /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("hr", {}, void 0, false, {
+                fileName: "src/components/Home.tsx",
+                lineNumber: 276,
                 columnNumber: 7
             }, undefined),
             /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("footer", {
                 children: [
                     /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("p", {
+                        children: [
+                            /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("span", {
+                                children: [
+                                    /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("sup", {
+                                        children: "1"
+                                    }, void 0, false, {
+                                        fileName: "src/components/Home.tsx",
+                                        lineNumber: 280,
+                                        columnNumber: 13
+                                    }, undefined),
+                                    " In 2026,",
+                                    ' ',
+                                    /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("a", {
+                                        href: "https://baseballsavant.mlb.com/statcast_search?hfAB=home%5C.%5C.run%7C&hfGT=R%7C&hfSea=2026%7C&player_type=batter&batters_lookup%5B%5D=670541&group_by=name&sort_col=launch_angle&sort_order=desc&chk_stats_launch_angle=on#results",
+                                        children: "Savant says"
+                                    }, void 0, false, {
+                                        fileName: "src/components/Home.tsx",
+                                        lineNumber: 281,
+                                        columnNumber: 13
+                                    }, undefined),
+                                    ' ',
+                                    "it was 29\xb0.\xa0",
+                                    /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("a", {
+                                        href: "#note1",
+                                        id: "ref1",
+                                        children: "\u21A9"
+                                    }, void 0, false, {
+                                        fileName: "src/components/Home.tsx",
+                                        lineNumber: 285,
+                                        columnNumber: 13
+                                    }, undefined)
+                                ]
+                            }, void 0, true, {
+                                fileName: "src/components/Home.tsx",
+                                lineNumber: 279,
+                                columnNumber: 11
+                            }, undefined),
+                            /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("br", {}, void 0, false, {
+                                fileName: "src/components/Home.tsx",
+                                lineNumber: 289,
+                                columnNumber: 11
+                            }, undefined),
+                            /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("span", {
+                                children: [
+                                    /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("sup", {
+                                        children: "2"
+                                    }, void 0, false, {
+                                        fileName: "src/components/Home.tsx",
+                                        lineNumber: 291,
+                                        columnNumber: 13
+                                    }, undefined),
+                                    " Are you kidding me, I\u2019m not doing that.\xa0",
+                                    /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("a", {
+                                        href: "#note2",
+                                        id: "ref2",
+                                        children: "\u21A9"
+                                    }, void 0, false, {
+                                        fileName: "src/components/Home.tsx",
+                                        lineNumber: 292,
+                                        columnNumber: 13
+                                    }, undefined)
+                                ]
+                            }, void 0, true, {
+                                fileName: "src/components/Home.tsx",
+                                lineNumber: 290,
+                                columnNumber: 11
+                            }, undefined)
+                        ]
+                    }, void 0, true, {
+                        fileName: "src/components/Home.tsx",
+                        lineNumber: 278,
+                        columnNumber: 9
+                    }, undefined),
+                    /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("p", {
                         children: /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("em", {
-                            children: "Data includes all 2026 appearances. 2019-2025 coming soon..."
+                            children: "Data includes all MLB regular season, postseason, and All-Star Game appearances, 2019-2026."
                         }, void 0, false, {
                             fileName: "src/components/Home.tsx",
-                            lineNumber: 96,
+                            lineNumber: 298,
                             columnNumber: 11
                         }, undefined)
                     }, void 0, false, {
                         fileName: "src/components/Home.tsx",
-                        lineNumber: 95,
+                        lineNumber: 297,
+                        columnNumber: 9
+                    }, undefined),
+                    /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("hr", {}, void 0, false, {
+                        fileName: "src/components/Home.tsx",
+                        lineNumber: 303,
                         columnNumber: 9
                     }, undefined),
                     /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("p", {
@@ -33219,7 +33917,7 @@ const Home = ()=>{
                                 children: "Ruhee"
                             }, void 0, false, {
                                 fileName: "src/components/Home.tsx",
-                                lineNumber: 100,
+                                lineNumber: 306,
                                 columnNumber: 11
                             }, undefined),
                             ", the stupid brain behind the",
@@ -33229,63 +33927,64 @@ const Home = ()=>{
                                 children: "David Price Nickname Generator"
                             }, void 0, false, {
                                 fileName: "src/components/Home.tsx",
-                                lineNumber: 102,
+                                lineNumber: 308,
                                 columnNumber: 11
                             }, undefined),
                             ' ',
                             "and the Stanton Strikeout Tracker.",
-                            ' ',
-                            /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)((0, _reactRouterDom.Link), {
-                                to: "release-notes",
-                                children: "Check out the release notes"
-                            }, void 0, false, {
-                                fileName: "src/components/Home.tsx",
-                                lineNumber: 106,
-                                columnNumber: 11
-                            }, undefined),
-                            " or",
-                            ' ',
-                            /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("a", {
-                                href: "mailto:ruhee.dewji@gmail.com",
-                                children: "send feedback"
-                            }, void 0, false, {
-                                fileName: "src/components/Home.tsx",
-                                lineNumber: 107,
-                                columnNumber: 11
-                            }, undefined),
-                            "."
+                            ' '
                         ]
                     }, void 0, true, {
                         fileName: "src/components/Home.tsx",
-                        lineNumber: 98,
+                        lineNumber: 304,
                         columnNumber: 9
                     }, undefined),
                     /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)((0, _reactRouterDom.Link), {
                         to: "credits",
-                        children: "The credits are here"
+                        children: "Data and photo credits are here"
                     }, void 0, false, {
                         fileName: "src/components/Home.tsx",
-                        lineNumber: 109,
+                        lineNumber: 313,
                         columnNumber: 9
                     }, undefined),
-                    ", including data and photos.",
+                    ", and",
+                    ' ',
+                    /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)((0, _reactRouterDom.Link), {
+                        to: "release-notes",
+                        children: "release notes here"
+                    }, void 0, false, {
+                        fileName: "src/components/Home.tsx",
+                        lineNumber: 314,
+                        columnNumber: 9
+                    }, undefined),
+                    ". You can also",
+                    ' ',
+                    /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("a", {
+                        href: "mailto:ruhee.dewji@gmail.com",
+                        children: "email me"
+                    }, void 0, false, {
+                        fileName: "src/components/Home.tsx",
+                        lineNumber: 315,
+                        columnNumber: 9
+                    }, undefined),
+                    ".",
                     /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("p", {
                         children: "Sincerest and most sheepish apologies to Dylan Cease. \uD83D\uDC51"
                     }, void 0, false, {
                         fileName: "src/components/Home.tsx",
-                        lineNumber: 111,
+                        lineNumber: 316,
                         columnNumber: 9
                     }, undefined)
                 ]
             }, void 0, true, {
                 fileName: "src/components/Home.tsx",
-                lineNumber: 94,
+                lineNumber: 277,
                 columnNumber: 7
             }, undefined)
         ]
     }, void 0, true, {
         fileName: "src/components/Home.tsx",
-        lineNumber: 16,
+        lineNumber: 39,
         columnNumber: 5
     }, undefined);
 };
@@ -33298,7 +33997,600 @@ $RefreshReg$(_c, "Home");
   globalThis.$RefreshReg$ = prevRefreshReg;
   globalThis.$RefreshSig$ = prevRefreshSig;
 }
-},{"react/jsx-dev-runtime":"dVPUn","react-router-dom":"fKeYf","./charts/BarChart":"fsRKI","@parcel/transformer-js/src/esmodule-helpers.js":"jnFvT","@parcel/transformer-react-refresh-wrap/lib/helpers/helpers.js":"7h6Pi","../data/common":"baGnG","../data/chartData":"kR6jO"}],"fsRKI":[function(require,module,exports,__globalThis) {
+},{"react/jsx-dev-runtime":"dVPUn","react-router-dom":"fKeYf","../data/newChartData":"7aXpw","../data/averages-full":"9vTnr","../data/fangraphs":"1Lfm6","../data/velocities":"jJjyu","./charts/BarChart":"fsRKI","url:../assets/v2-graph/stache-only.jpg":"247IT","url:../assets/v2-graph/patch.jpg":"52e0m","url:../assets/v2-graph/stubble-stache.jpg":"16gGb","url:../assets/v2-graph/full-new.jpg":"8qPsW","url:../assets/v2-graph/long-new.jpg":"8mgIG","url:../assets/v2-graph/short-stache.jpg":"j22uJ","url:../assets/v2-graph/mountain.jpg":"ieFwn","url:../assets/muttonchops.jpg":"7FeNt","url:../assets/wolverine.jpg":"fmYJ2","url:../assets/lemmy.jpg":"d2GiI","./ScreenReaderTable":"hFuOT","@parcel/transformer-js/src/esmodule-helpers.js":"jnFvT","@parcel/transformer-react-refresh-wrap/lib/helpers/helpers.js":"7h6Pi"}],"7aXpw":[function(require,module,exports,__globalThis) {
+// chartData.ts is the prod 2026 stuff, leave that alone while tinkering.
+// this will eventually replace it.
+var parcelHelpers = require("@parcel/transformer-js/src/esmodule-helpers.js");
+parcelHelpers.defineInteropFlag(exports);
+parcelHelpers.export(exports, "newLabelImagesSources", ()=>newLabelImagesSources);
+parcelHelpers.export(exports, "breakingVeloData", ()=>breakingVeloData);
+parcelHelpers.export(exports, "gameScoreData", ()=>gameScoreData);
+parcelHelpers.export(exports, "k9data", ()=>k9data);
+parcelHelpers.export(exports, "kPercentageData", ()=>kPercentageData);
+parcelHelpers.export(exports, "veloData", ()=>veloData);
+parcelHelpers.export(exports, "occurrenceData", ()=>occurrenceData);
+parcelHelpers.export(exports, "stuffPlusData", ()=>stuffPlusData);
+parcelHelpers.export(exports, "newChartConfig", ()=>newChartConfig);
+parcelHelpers.export(exports, "totalStarts", ()=>totalStarts);
+var _averagesFull = require("./averages-full");
+var _velocities = require("./velocities");
+var _cleanJpg = require("url:../assets/v2-graph/clean.jpg");
+var _cleanJpgDefault = parcelHelpers.interopDefault(_cleanJpg);
+var _stubbleJpg = require("url:../assets/v2-graph/stubble.jpg");
+var _stubbleJpgDefault = parcelHelpers.interopDefault(_stubbleJpg);
+var _stacheOnlyJpg = require("url:../assets/v2-graph/stache-only.jpg");
+var _stacheOnlyJpgDefault = parcelHelpers.interopDefault(_stacheOnlyJpg);
+var _patchJpg = require("url:../assets/v2-graph/patch.jpg");
+var _patchJpgDefault = parcelHelpers.interopDefault(_patchJpg);
+var _stubbleStacheJpg = require("url:../assets/v2-graph/stubble-stache.jpg");
+var _stubbleStacheJpgDefault = parcelHelpers.interopDefault(_stubbleStacheJpg);
+var _shortStacheJpg = require("url:../assets/v2-graph/short-stache.jpg");
+var _shortStacheJpgDefault = parcelHelpers.interopDefault(_shortStacheJpg);
+var _shortNewJpg = require("url:../assets/v2-graph/short-new.jpg");
+var _shortNewJpgDefault = parcelHelpers.interopDefault(_shortNewJpg);
+var _fullNewJpg = require("url:../assets/v2-graph/full-new.jpg");
+var _fullNewJpgDefault = parcelHelpers.interopDefault(_fullNewJpg);
+var _longNewJpg = require("url:../assets/v2-graph/long-new.jpg");
+var _longNewJpgDefault = parcelHelpers.interopDefault(_longNewJpg);
+var _mountainJpg = require("url:../assets/v2-graph/mountain.jpg");
+var _mountainJpgDefault = parcelHelpers.interopDefault(_mountainJpg);
+var _placeholderPng = require("url:../assets/placeholder.png");
+var _placeholderPngDefault = parcelHelpers.interopDefault(_placeholderPng);
+var _fangraphs = require("./fangraphs");
+const labelImages = {
+    'Clean shaven': (0, _cleanJpgDefault.default),
+    Stubble: (0, _stubbleJpgDefault.default),
+    'Stache only': (0, _stacheOnlyJpgDefault.default),
+    'Stache + soul patch': (0, _patchJpgDefault.default),
+    'Stubble + stache': (0, _stubbleStacheJpgDefault.default),
+    'Short beard + stache': (0, _shortStacheJpgDefault.default),
+    'Short beard': (0, _shortNewJpgDefault.default),
+    'Full beard': (0, _fullNewJpgDefault.default),
+    'Long beard': (0, _longNewJpgDefault.default),
+    'Mountain man beard': (0, _mountainJpgDefault.default)
+};
+const newLabelImagesSources = (0, _velocities.formats).map((format)=>labelImages[format] || (0, _placeholderPngDefault.default));
+const breakingVeloData = {
+    labels: (0, _velocities.formats),
+    datasets: [
+        {
+            label: 'Slider',
+            data: (0, _velocities.velocities)['Slider'],
+            backgroundColor: 'rgba(166, 36, 189, 0.5)',
+            borderWidth: 1,
+            borderColor: 'rgb(166, 36, 189)'
+        },
+        {
+            label: 'Sweeper',
+            data: (0, _velocities.velocities)['Sweeper'],
+            backgroundColor: 'rgba(189, 166, 36, 0.5)',
+            borderWidth: 1,
+            borderColor: 'rgb(189, 166, 36)'
+        },
+        {
+            label: 'Knuckle Curve',
+            data: (0, _velocities.velocities)['Knuckle Curve'],
+            backgroundColor: 'rgba(36, 189, 166, 0.5)',
+            borderWidth: 1,
+            borderColor: 'rgb(36, 189, 166, 1)'
+        }
+    ]
+};
+const gameScoreData = {
+    labels: (0, _velocities.formats),
+    datasets: [
+        {
+            label: 'Average',
+            data: (0, _averagesFull.averages)['Game score'],
+            backgroundColor: 'rgba(140, 36, 97, 0.5)',
+            borderColor: 'rgba(140, 36, 97, 1)',
+            borderWidth: 1
+        },
+        {
+            label: 'Highest',
+            data: (0, _averagesFull.averages)['Game score max'],
+            backgroundColor: 'rgba(36, 140, 131, 0.5)',
+            borderColor: 'rgba(36, 140, 131, 1)',
+            borderWidth: 1
+        }
+    ]
+};
+const k9data = {
+    labels: (0, _velocities.formats),
+    datasets: [
+        {
+            label: 'K/9',
+            data: (0, _averagesFull.averages)['K/9'],
+            backgroundColor: 'rgba(6, 86, 61, 0.5)',
+            borderColor: 'rgba(6, 86, 61, 1)',
+            borderWidth: 1
+        }
+    ]
+};
+const kPercentageData = {
+    labels: (0, _velocities.formats),
+    datasets: [
+        {
+            label: 'K%',
+            data: (0, _averagesFull.averages)['K%'],
+            backgroundColor: 'rgba(35, 83, 71, 0.5)',
+            borderColor: 'rgba(35, 83, 71, 1)',
+            borderWidth: 1
+        }
+    ]
+};
+const veloData = {
+    labels: (0, _velocities.formats),
+    datasets: [
+        {
+            label: 'Four-seam',
+            data: (0, _velocities.velocities)['4-Seam Fastball'],
+            backgroundColor: 'rgba(158, 39, 57, 0.5)',
+            borderColor: 'rgb(158, 39, 57)',
+            borderWidth: 1
+        },
+        {
+            label: 'Sinker',
+            data: (0, _velocities.velocities)['Sinker'],
+            backgroundColor: 'rgba(39, 116, 158, 0.5)',
+            borderColor: 'rgb(39, 116, 158)',
+            borderWidth: 1
+        }
+    ]
+};
+const occurrenceData = {
+    labels: (0, _velocities.formats),
+    datasets: [
+        {
+            label: 'Appearances',
+            data: (0, _velocities.starts),
+            backgroundColor: 'rgba(113, 89, 123, 0.5)',
+            borderColor: 'rgba(113, 89, 123, 1)',
+            borderWidth: 1
+        }
+    ]
+};
+const stuffPlusData = {
+    labels: (0, _velocities.formats),
+    datasets: [
+        {
+            label: 'Stuff+',
+            data: (0, _fangraphs.stuffs),
+            backgroundColor: 'rgba(80, 174, 38, 0.5)',
+            borderWidth: 1,
+            borderColor: 'rgba(80, 174, 38, 1)'
+        }
+    ]
+};
+const newChartConfig = {
+    velo: {
+        legendXMin: 94,
+        title: 'Average Fastball Velocity'
+    },
+    breaking: {
+        title: 'Average Breaking Ball Velocity'
+    },
+    gameScore: {
+        legendXMin: 30,
+        title: 'Game Scores'
+    },
+    k9: {
+        legendXMin: 7,
+        title: 'Strikeouts/9'
+    },
+    kPercentage: {
+        legendXMin: 18,
+        title: 'Strikeout %'
+    },
+    stuffPlus: {
+        title: 'Stuff+ by style',
+        legendXMin: 40
+    },
+    appearances: {
+        title: 'Appearances per style'
+    }
+};
+const totalStarts = (0, _velocities.starts).reduce((acc, curr)=>acc + curr, 0);
+
+},{"./averages-full":"9vTnr","./velocities":"jJjyu","url:../assets/v2-graph/clean.jpg":"liWxO","url:../assets/v2-graph/stubble.jpg":"bu6iq","url:../assets/v2-graph/stache-only.jpg":"247IT","url:../assets/v2-graph/patch.jpg":"52e0m","url:../assets/v2-graph/stubble-stache.jpg":"16gGb","url:../assets/v2-graph/short-stache.jpg":"j22uJ","url:../assets/v2-graph/short-new.jpg":"fLi34","url:../assets/v2-graph/full-new.jpg":"8qPsW","url:../assets/v2-graph/long-new.jpg":"8mgIG","url:../assets/v2-graph/mountain.jpg":"ieFwn","url:../assets/placeholder.png":"jLmyh","./fangraphs":"1Lfm6","@parcel/transformer-js/src/esmodule-helpers.js":"jnFvT"}],"9vTnr":[function(require,module,exports,__globalThis) {
+// Generated by convertCsv.js from averages-full.csv. Do not edit by hand.
+var parcelHelpers = require("@parcel/transformer-js/src/esmodule-helpers.js");
+parcelHelpers.defineInteropFlag(exports);
+parcelHelpers.export(exports, "formats", ()=>formats);
+parcelHelpers.export(exports, "averages", ()=>averages);
+const formats = [
+    'Clean shaven',
+    'Stubble',
+    'Stache only',
+    'Stache + soul patch',
+    'Stubble + stache',
+    'Short beard + stache',
+    'Short beard',
+    'Full beard',
+    'Long beard',
+    'Mountain man beard'
+];
+const averages = {
+    '4 seam': [
+        97.1,
+        96.5,
+        96.6,
+        97.1,
+        96.3,
+        96.1,
+        96.8,
+        96.8,
+        96.7,
+        97
+    ],
+    Sinker: [
+        95.6,
+        96.2,
+        96.1,
+        96,
+        96.8,
+        95.7,
+        96.4,
+        95.9,
+        95.3,
+        95.5
+    ],
+    Slider: [
+        85.9,
+        85,
+        87.4,
+        88.2,
+        87.5,
+        87.3,
+        85.8,
+        86.6,
+        87.3,
+        87.8
+    ],
+    Sweeper: [
+        83.5,
+        84.7,
+        84.6,
+        82.6,
+        84.6,
+        84.6,
+        84.7,
+        83.7,
+        82.9,
+        83.3
+    ],
+    Change: [
+        81.3,
+        81,
+        77,
+        78,
+        74.8,
+        75.1,
+        81.5,
+        80.2,
+        75.9,
+        76.9
+    ],
+    'Knuckle curve': [
+        80.1,
+        79.4,
+        81.2,
+        82,
+        81.6,
+        80.7,
+        79.4,
+        80.5,
+        81.1,
+        80.1
+    ],
+    'Game score': [
+        42,
+        51,
+        57,
+        55,
+        59,
+        44,
+        52,
+        53,
+        62,
+        53
+    ],
+    'Game score max': [
+        50,
+        76,
+        90,
+        93,
+        81,
+        68,
+        80,
+        79,
+        94,
+        72
+    ],
+    'K/9': [
+        8.41,
+        8.2,
+        11.39,
+        11.17,
+        10.97,
+        11.94,
+        10.98,
+        11.13,
+        11.66,
+        12.32
+    ],
+    'K%': [
+        20.65,
+        20.9,
+        30.03,
+        29.84,
+        29.2,
+        28,
+        27.89,
+        29.24,
+        32.44,
+        32.64
+    ]
+};
+
+},{"@parcel/transformer-js/src/esmodule-helpers.js":"jnFvT"}],"jJjyu":[function(require,module,exports,__globalThis) {
+// Generated by buildData.js from the Savant pitch files. Do not edit by hand.
+// Accumulates all pitches of a given type for a given format and then averages them
+var parcelHelpers = require("@parcel/transformer-js/src/esmodule-helpers.js");
+parcelHelpers.defineInteropFlag(exports);
+parcelHelpers.export(exports, "formats", ()=>formats);
+parcelHelpers.export(exports, "velocities", ()=>velocities);
+parcelHelpers.export(exports, "pitchCounts", ()=>pitchCounts);
+parcelHelpers.export(exports, "starts", ()=>starts);
+const formats = [
+    'Clean shaven',
+    'Stubble',
+    'Stache only',
+    'Stache + soul patch',
+    'Stubble + stache',
+    'Short beard + stache',
+    'Short beard',
+    'Full beard',
+    'Long beard',
+    'Mountain man beard'
+];
+const velocities = {
+    '4-Seam Fastball': [
+        97.1,
+        96.3,
+        96.6,
+        97.1,
+        96.4,
+        96.1,
+        96.7,
+        96.8,
+        96.7,
+        97
+    ],
+    Changeup: [
+        82.7,
+        79.6,
+        76.8,
+        82,
+        75.6,
+        76.8,
+        82.1,
+        80.4,
+        78.6,
+        77.7
+    ],
+    Cutter: [
+        null,
+        null,
+        null,
+        null,
+        91,
+        null,
+        null,
+        null,
+        92,
+        91.3
+    ],
+    'Knuckle Curve': [
+        79.7,
+        79.5,
+        81,
+        82.1,
+        81.2,
+        80.7,
+        79.7,
+        80.3,
+        80.9,
+        80.3
+    ],
+    Sinker: [
+        95.7,
+        96.2,
+        95.9,
+        96,
+        96.4,
+        96,
+        96.7,
+        95.8,
+        95.2,
+        95.6
+    ],
+    Slider: [
+        86.5,
+        85.6,
+        87.4,
+        88.1,
+        87.4,
+        87.4,
+        86.1,
+        86.9,
+        87.3,
+        87.9
+    ],
+    Sweeper: [
+        83.4,
+        84.6,
+        84.4,
+        82.8,
+        84.9,
+        84.6,
+        84.6,
+        83.9,
+        83.1,
+        84.3
+    ]
+};
+const pitchCounts = {
+    '4-Seam Fastball': [
+        185,
+        444,
+        1957,
+        1389,
+        1003,
+        531,
+        811,
+        1123,
+        1205,
+        412
+    ],
+    Changeup: [
+        27,
+        78,
+        118,
+        149,
+        26,
+        36,
+        174,
+        229,
+        156,
+        64
+    ],
+    Cutter: [
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        14,
+        3
+    ],
+    'Knuckle Curve': [
+        60,
+        146,
+        609,
+        290,
+        284,
+        185,
+        223,
+        311,
+        335,
+        106
+    ],
+    Sinker: [
+        15,
+        12,
+        77,
+        110,
+        25,
+        27,
+        49,
+        51,
+        51,
+        22
+    ],
+    Slider: [
+        88,
+        316,
+        1858,
+        1312,
+        967,
+        462,
+        460,
+        857,
+        998,
+        370
+    ],
+    Sweeper: [
+        2,
+        4,
+        59,
+        148,
+        13,
+        17,
+        6,
+        25,
+        82,
+        19
+    ]
+};
+const starts = [
+    4,
+    11,
+    48,
+    36,
+    24,
+    13,
+    19,
+    27,
+    29,
+    12
+];
+
+},{"@parcel/transformer-js/src/esmodule-helpers.js":"jnFvT"}],"liWxO":[function(require,module,exports,__globalThis) {
+module.exports = module.bundle.resolve("clean.9f165e38.jpg") + "?" + Date.now();
+
+},{}],"bu6iq":[function(require,module,exports,__globalThis) {
+module.exports = module.bundle.resolve("stubble.b0c1b34a.jpg") + "?" + Date.now();
+
+},{}],"247IT":[function(require,module,exports,__globalThis) {
+module.exports = module.bundle.resolve("stache-only.ed2175d2.jpg") + "?" + Date.now();
+
+},{}],"52e0m":[function(require,module,exports,__globalThis) {
+module.exports = module.bundle.resolve("patch.a3695820.jpg") + "?" + Date.now();
+
+},{}],"16gGb":[function(require,module,exports,__globalThis) {
+module.exports = module.bundle.resolve("stubble-stache.756670e3.jpg") + "?" + Date.now();
+
+},{}],"j22uJ":[function(require,module,exports,__globalThis) {
+module.exports = module.bundle.resolve("short-stache.517f5ef3.jpg") + "?" + Date.now();
+
+},{}],"fLi34":[function(require,module,exports,__globalThis) {
+module.exports = module.bundle.resolve("short-new.60aff6de.jpg") + "?" + Date.now();
+
+},{}],"8qPsW":[function(require,module,exports,__globalThis) {
+module.exports = module.bundle.resolve("full-new.a5135347.jpg") + "?" + Date.now();
+
+},{}],"8mgIG":[function(require,module,exports,__globalThis) {
+module.exports = module.bundle.resolve("long-new.79f8e49c.jpg") + "?" + Date.now();
+
+},{}],"ieFwn":[function(require,module,exports,__globalThis) {
+module.exports = module.bundle.resolve("mountain.469b21c7.jpg") + "?" + Date.now();
+
+},{}],"jLmyh":[function(require,module,exports,__globalThis) {
+module.exports = module.bundle.resolve("placeholder.0f8d4211.png") + "?" + Date.now();
+
+},{}],"1Lfm6":[function(require,module,exports,__globalThis) {
+// Generated by buildFangraphsData.js from FG Advanced Pitching game log export. Do not edit by hand.
+var parcelHelpers = require("@parcel/transformer-js/src/esmodule-helpers.js");
+parcelHelpers.defineInteropFlag(exports);
+parcelHelpers.export(exports, "stuffs", ()=>stuffs);
+const stuffs = [
+    54.06,
+    76.57,
+    106.5,
+    108.12,
+    107.28,
+    102.65,
+    80.84,
+    86.71,
+    106.86,
+    109.93
+];
+
+},{"@parcel/transformer-js/src/esmodule-helpers.js":"jnFvT"}],"fsRKI":[function(require,module,exports,__globalThis) {
 var $parcel$ReactRefreshHelpers$d53f = require("@parcel/transformer-react-refresh-wrap/lib/helpers/helpers.js");
 $parcel$ReactRefreshHelpers$d53f.init();
 var prevRefreshReg = globalThis.$RefreshReg$;
@@ -47482,1632 +48774,7 @@ module.exports = module.bundle.resolve("short.fc39774e.jpg") + "?" + Date.now();
 },{}],"crIGF":[function(require,module,exports,__globalThis) {
 module.exports = module.bundle.resolve("stache.0ea38e70.jpg") + "?" + Date.now();
 
-},{}],"kR6jO":[function(require,module,exports,__globalThis) {
-var parcelHelpers = require("@parcel/transformer-js/src/esmodule-helpers.js");
-parcelHelpers.defineInteropFlag(exports);
-parcelHelpers.export(exports, "breakingVeloData", ()=>breakingVeloData);
-parcelHelpers.export(exports, "gameScoreData", ()=>gameScoreData);
-parcelHelpers.export(exports, "k9data", ()=>k9data);
-parcelHelpers.export(exports, "veloData", ()=>veloData);
-var _averages = require("./averages");
-const breakingVeloData = {
-    labels: (0, _averages.formats),
-    datasets: [
-        {
-            label: 'Slider',
-            data: (0, _averages.averages)['Slider'],
-            backgroundColor: 'rgba(29, 45, 92, 0.5)',
-            borderWidth: 1,
-            borderColor: 'rgb(29, 45, 92)'
-        },
-        {
-            label: 'Sweeper',
-            data: (0, _averages.averages)['Sweeper'],
-            backgroundColor: 'rgba(108, 54, 124, 0.5)',
-            borderWidth: 1,
-            borderColor: 'rgb(108, 54, 124)'
-        },
-        {
-            label: 'Changeup',
-            data: (0, _averages.averages)['Change'],
-            backgroundColor: 'rgba(187, 52, 121, 0.5)',
-            borderWidth: 1,
-            borderColor: 'rgba(187, 52, 121, 1)'
-        },
-        {
-            label: 'Knuckle Curve',
-            data: (0, _averages.averages)['Knuckle curve'],
-            backgroundColor: 'rgba(255, 145, 0, 0.5)',
-            borderWidth: 1,
-            borderColor: 'rgb(255, 145, 0, 1)'
-        }
-    ]
-};
-const gameScoreData = {
-    labels: (0, _averages.formats),
-    datasets: [
-        {
-            label: 'Average',
-            data: (0, _averages.averages)['Game score'],
-            backgroundColor: 'rgba(140, 36, 97, 0.5)',
-            borderColor: 'rgba(140, 36, 97, 1)',
-            borderWidth: 1
-        },
-        {
-            label: 'Highest',
-            data: (0, _averages.averages)['Game score max'],
-            backgroundColor: 'rgba(19, 74, 142, 0.5)',
-            borderColor: 'rgba(19, 74, 142, 1)',
-            borderWidth: 1
-        }
-    ]
-};
-const k9data = {
-    labels: (0, _averages.formats),
-    datasets: [
-        {
-            label: 'K/9',
-            data: (0, _averages.averages)['K/9'],
-            backgroundColor: 'rgba(6, 86, 61, 0.5)',
-            borderColor: 'rgba(6, 86, 61, 1)',
-            borderWidth: 1
-        }
-    ]
-};
-const veloData = {
-    labels: (0, _averages.formats),
-    datasets: [
-        {
-            label: 'Four-seam',
-            data: (0, _averages.averages)['4 seam'],
-            backgroundColor: 'rgba(142, 16, 16, 0.5)',
-            borderColor: 'rgba(142, 16, 16, 1)',
-            borderWidth: 1
-        },
-        {
-            label: 'Sinker',
-            data: (0, _averages.averages)['Sinker'],
-            backgroundColor: 'rgba(94, 82, 185, 0.5)',
-            borderColor: 'rgba(94, 82, 185, 1)',
-            borderWidth: 1
-        }
-    ]
-};
-
-},{"./averages":"dOBoI","@parcel/transformer-js/src/esmodule-helpers.js":"jnFvT"}],"dOBoI":[function(require,module,exports,__globalThis) {
-// Generated by convertCsv.js from averages.csv. Do not edit by hand.
-var parcelHelpers = require("@parcel/transformer-js/src/esmodule-helpers.js");
-parcelHelpers.defineInteropFlag(exports);
-parcelHelpers.export(exports, "formats", ()=>formats);
-parcelHelpers.export(exports, "averages", ()=>averages);
-const formats = [
-    'Stache and soul patch',
-    'Short beard',
-    'Full beard',
-    'Long beard'
-];
-const averages = {
-    '4 seam': [
-        97.4,
-        96.7,
-        97,
-        95.9
-    ],
-    Sinker: [
-        95.9,
-        95.8,
-        96.2,
-        94.8
-    ],
-    Slider: [
-        89,
-        88.6,
-        89,
-        88
-    ],
-    Sweeper: [
-        83.3,
-        84.1,
-        82.8,
-        81.4
-    ],
-    Change: [
-        83.3,
-        82,
-        80.2,
-        78.6
-    ],
-    'Knuckle curve': [
-        82.3,
-        81.7,
-        81.9,
-        80.4
-    ],
-    'Game score': [
-        57.7,
-        55.4,
-        72.8,
-        66.9
-    ],
-    'Game score max': [
-        77,
-        72,
-        94,
-        82
-    ],
-    'K/9': [
-        13.25,
-        14.03,
-        11.7,
-        11.3
-    ]
-};
-
-},{"@parcel/transformer-js/src/esmodule-helpers.js":"jnFvT"}],"98NKg":[function(require,module,exports,__globalThis) {
-var $parcel$ReactRefreshHelpers$e14f = require("@parcel/transformer-react-refresh-wrap/lib/helpers/helpers.js");
-$parcel$ReactRefreshHelpers$e14f.init();
-var prevRefreshReg = globalThis.$RefreshReg$;
-var prevRefreshSig = globalThis.$RefreshSig$;
-$parcel$ReactRefreshHelpers$e14f.prelude(module);
-
-try {
-var parcelHelpers = require("@parcel/transformer-js/src/esmodule-helpers.js");
-parcelHelpers.defineInteropFlag(exports);
-parcelHelpers.export(exports, "ErrorScreen", ()=>ErrorScreen);
-var _jsxDevRuntime = require("react/jsx-dev-runtime");
-var _reactRouterDom = require("react-router-dom");
-var _s = $RefreshSig$();
-const ErrorScreen = ()=>{
-    _s();
-    const error = (0, _reactRouterDom.useRouteError)();
-    if ((0, _reactRouterDom.isRouteErrorResponse)(error) && error.status === 404) return /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("div", {
-        className: "container",
-        children: [
-            /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("h1", {
-                className: "masked",
-                children: /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)((0, _reactRouterDom.Link), {
-                    to: "/",
-                    children: "STACHECAST"
-                }, void 0, false, {
-                    fileName: "src/components/ErrorScreen.tsx",
-                    lineNumber: 10,
-                    columnNumber: 11
-                }, undefined)
-            }, void 0, false, {
-                fileName: "src/components/ErrorScreen.tsx",
-                lineNumber: 9,
-                columnNumber: 9
-            }, undefined),
-            /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("p", {
-                children: "Sorry, that page doesn\u2019t exist!"
-            }, void 0, false, {
-                fileName: "src/components/ErrorScreen.tsx",
-                lineNumber: 12,
-                columnNumber: 9
-            }, undefined),
-            /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)((0, _reactRouterDom.Link), {
-                to: "/",
-                children: "Back home"
-            }, void 0, false, {
-                fileName: "src/components/ErrorScreen.tsx",
-                lineNumber: 13,
-                columnNumber: 9
-            }, undefined)
-        ]
-    }, void 0, true, {
-        fileName: "src/components/ErrorScreen.tsx",
-        lineNumber: 8,
-        columnNumber: 7
-    }, undefined);
-    return /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("div", {
-        children: [
-            /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("p", {
-                children: error?.message || 'An unexpected error occurred.'
-            }, void 0, false, {
-                fileName: "src/components/ErrorScreen.tsx",
-                lineNumber: 20,
-                columnNumber: 7
-            }, undefined),
-            /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)((0, _reactRouterDom.Link), {
-                to: "/",
-                children: "Back home"
-            }, void 0, false, {
-                fileName: "src/components/ErrorScreen.tsx",
-                lineNumber: 21,
-                columnNumber: 7
-            }, undefined)
-        ]
-    }, void 0, true, {
-        fileName: "src/components/ErrorScreen.tsx",
-        lineNumber: 19,
-        columnNumber: 5
-    }, undefined);
-};
-_s(ErrorScreen, "oAgjgbJzsRXlB89+MoVumxMQqKM=", false, function() {
-    return [
-        (0, _reactRouterDom.useRouteError)
-    ];
-});
-_c = ErrorScreen;
-var _c;
-$RefreshReg$(_c, "ErrorScreen");
-
-  $parcel$ReactRefreshHelpers$e14f.postlude(module);
-} finally {
-  globalThis.$RefreshReg$ = prevRefreshReg;
-  globalThis.$RefreshSig$ = prevRefreshSig;
-}
-},{"react/jsx-dev-runtime":"dVPUn","react-router-dom":"fKeYf","@parcel/transformer-js/src/esmodule-helpers.js":"jnFvT","@parcel/transformer-react-refresh-wrap/lib/helpers/helpers.js":"7h6Pi"}],"jMBTZ":[function(require,module,exports,__globalThis) {
-var $parcel$ReactRefreshHelpers$3e7a = require("@parcel/transformer-react-refresh-wrap/lib/helpers/helpers.js");
-$parcel$ReactRefreshHelpers$3e7a.init();
-var prevRefreshReg = globalThis.$RefreshReg$;
-var prevRefreshSig = globalThis.$RefreshSig$;
-$parcel$ReactRefreshHelpers$3e7a.prelude(module);
-
-try {
-var parcelHelpers = require("@parcel/transformer-js/src/esmodule-helpers.js");
-parcelHelpers.defineInteropFlag(exports);
-parcelHelpers.export(exports, "AltHome", ()=>AltHome);
-var _jsxDevRuntime = require("react/jsx-dev-runtime");
-var _reactRouterDom = require("react-router-dom");
-var _newChartData = require("../data/newChartData");
-var _averagesFull = require("../data/averages-full");
-var _fangraphs = require("../data/fangraphs");
-var _velocities = require("../data/velocities");
-var _barChart = require("./charts/BarChart");
-var _stacheOnlyJpg = require("url:../assets/v2-graph/stache-only.jpg");
-var _stacheOnlyJpgDefault = parcelHelpers.interopDefault(_stacheOnlyJpg);
-var _patchJpg = require("url:../assets/v2-graph/patch.jpg");
-var _patchJpgDefault = parcelHelpers.interopDefault(_patchJpg);
-var _stubbleStacheJpg = require("url:../assets/v2-graph/stubble-stache.jpg");
-var _stubbleStacheJpgDefault = parcelHelpers.interopDefault(_stubbleStacheJpg);
-var _fullNewJpg = require("url:../assets/v2-graph/full-new.jpg");
-var _fullNewJpgDefault = parcelHelpers.interopDefault(_fullNewJpg);
-var _longNewJpg = require("url:../assets/v2-graph/long-new.jpg");
-var _longNewJpgDefault = parcelHelpers.interopDefault(_longNewJpg);
-var _shortStacheJpg = require("url:../assets/v2-graph/short-stache.jpg");
-var _shortStacheJpgDefault = parcelHelpers.interopDefault(_shortStacheJpg);
-var _mountainJpg = require("url:../assets/v2-graph/mountain.jpg");
-var _mountainJpgDefault = parcelHelpers.interopDefault(_mountainJpg);
-var _muttonchopsJpg = require("url:../assets/muttonchops.jpg");
-var _muttonchopsJpgDefault = parcelHelpers.interopDefault(_muttonchopsJpg);
-var _wolverineJpg = require("url:../assets/wolverine.jpg");
-var _wolverineJpgDefault = parcelHelpers.interopDefault(_wolverineJpg);
-var _lemmyJpg = require("url:../assets/lemmy.jpg");
-var _lemmyJpgDefault = parcelHelpers.interopDefault(_lemmyJpg);
-var _screenReaderTable = require("./ScreenReaderTable");
-const AltHome = ()=>{
-    const { appearances, breaking, gameScore, kPercentage, stuffPlus, velo } = (0, _newChartData.newChartConfig);
-    return /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("div", {
-        className: "alt-home",
-        children: [
-            /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("p", {
-                children: [
-                    "Baseball has a rich history of analysis. These days, we can examine just about every detail of a player or a game: what\u2019s the average launch angle on Yordan Alvarez\u2019s home runs?",
-                    /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("sup", {
-                        children: /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("a", {
-                            href: "#ref1",
-                            id: "note1",
-                            children: "1"
-                        }, void 0, false, {
-                            fileName: "src/components/AltHome.tsx",
-                            lineNumber: 45,
-                            columnNumber: 11
-                        }, undefined)
-                    }, void 0, false, {
-                        fileName: "src/components/AltHome.tsx",
-                        lineNumber: 44,
-                        columnNumber: 9
-                    }, undefined),
-                    ' ',
-                    "Do left-handed pitchers throw their fastballs better in the daytime or at night?",
-                    /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("sup", {
-                        children: /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("a", {
-                            href: "#ref2",
-                            id: "note2",
-                            children: "2"
-                        }, void 0, false, {
-                            fileName: "src/components/AltHome.tsx",
-                            lineNumber: 52,
-                            columnNumber: 11
-                        }, undefined)
-                    }, void 0, false, {
-                        fileName: "src/components/AltHome.tsx",
-                        lineNumber: 51,
-                        columnNumber: 9
-                    }, undefined)
-                ]
-            }, void 0, true, {
-                fileName: "src/components/AltHome.tsx",
-                lineNumber: 40,
-                columnNumber: 7
-            }, undefined),
-            /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("p", {
-                children: [
-                    "By all of the metrics available to us, it\u2019s obvious that the Blue Jays\u2019 Dylan Cease is ",
-                    /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("em", {
-                        children: "really"
-                    }, void 0, false, {
-                        fileName: "src/components/AltHome.tsx",
-                        lineNumber: 59,
-                        columnNumber: 36
-                    }, undefined),
-                    " good. He strikes guys out consistently, he throws hard, he\u2019s finished second in Cy Young voting twice. But there\u2019s still one thing those numbers can\u2019t quantify..."
-                ]
-            }, void 0, true, {
-                fileName: "src/components/AltHome.tsx",
-                lineNumber: 57,
-                columnNumber: 7
-            }, undefined),
-            /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("div", {
-                className: "intro-images",
-                children: [
-                    /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("img", {
-                        src: (0, _stacheOnlyJpgDefault.default),
-                        alt: "Dylan Cease with a mustache"
-                    }, void 0, false, {
-                        fileName: "src/components/AltHome.tsx",
-                        lineNumber: 65,
-                        columnNumber: 9
-                    }, undefined),
-                    /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("img", {
-                        src: (0, _longNewJpgDefault.default),
-                        alt: "Dylan Cease with a beard"
-                    }, void 0, false, {
-                        fileName: "src/components/AltHome.tsx",
-                        lineNumber: 66,
-                        columnNumber: 9
-                    }, undefined),
-                    /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("img", {
-                        src: (0, _stubbleStacheJpgDefault.default),
-                        alt: "Dylan Cease with a mustache and some stubble"
-                    }, void 0, false, {
-                        fileName: "src/components/AltHome.tsx",
-                        lineNumber: 67,
-                        columnNumber: 9
-                    }, undefined),
-                    /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("img", {
-                        src: (0, _mountainJpgDefault.default),
-                        alt: "Dylan Cease with a long beard"
-                    }, void 0, false, {
-                        fileName: "src/components/AltHome.tsx",
-                        lineNumber: 71,
-                        columnNumber: 9
-                    }, undefined),
-                    /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("img", {
-                        src: (0, _shortStacheJpgDefault.default),
-                        alt: "Dylan Cease with a long stache and a shorter beard"
-                    }, void 0, false, {
-                        fileName: "src/components/AltHome.tsx",
-                        lineNumber: 73,
-                        columnNumber: 9
-                    }, undefined),
-                    /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("img", {
-                        src: (0, _patchJpgDefault.default),
-                        alt: "Dylan Cease with a mustache and a soul patch"
-                    }, void 0, false, {
-                        fileName: "src/components/AltHome.tsx",
-                        lineNumber: 77,
-                        columnNumber: 9
-                    }, undefined),
-                    /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("img", {
-                        src: (0, _fullNewJpgDefault.default),
-                        className: "mobile-hidden",
-                        alt: "Dylan Cease with a beard"
-                    }, void 0, false, {
-                        fileName: "src/components/AltHome.tsx",
-                        lineNumber: 78,
-                        columnNumber: 9
-                    }, undefined)
-                ]
-            }, void 0, true, {
-                fileName: "src/components/AltHome.tsx",
-                lineNumber: 64,
-                columnNumber: 7
-            }, undefined),
-            /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("p", {
-                children: [
-                    "Over his 8 seasons in Major League Baseball, Dylan Cease has sported an impressive range of facial hair styles, including the classic old-timey \u2019stache and a beard reminiscent of many people\u2019s COVID quarantine looks. He\u2019s even been clean shaven (",
-                    /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("a", {
-                        href: "https://www.tiktok.com/@padres/video/7493972444055899438",
-                        children: "to much fanfare"
-                    }, void 0, false, {
-                        fileName: "src/components/AltHome.tsx",
-                        lineNumber: 90,
-                        columnNumber: 9
-                    }, undefined),
-                    "). But which one of these yields the best ",
-                    /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("em", {
-                        children: "results"
-                    }, void 0, false, {
-                        fileName: "src/components/AltHome.tsx",
-                        lineNumber: 93,
-                        columnNumber: 51
-                    }, undefined),
-                    "? Does he pitch better with the \u2019stache or without it? Could those Cy Young campaigns have ended differently if he had left the razor alone? It\u2019s time to find out."
-                ]
-            }, void 0, true, {
-                fileName: "src/components/AltHome.tsx",
-                lineNumber: 85,
-                columnNumber: 7
-            }, undefined),
-            /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("hr", {}, void 0, false, {
-                fileName: "src/components/AltHome.tsx",
-                lineNumber: 98,
-                columnNumber: 7
-            }, undefined),
-            /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("div", {
-                className: "chart-container-v2",
-                children: [
-                    /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)((0, _barChart.BarChart), {
-                        ariaLabel: kPercentage.title,
-                        data: (0, _newChartData.kPercentageData),
-                        labelImagesSources: (0, _newChartData.newLabelImagesSources),
-                        title: kPercentage.title,
-                        showLegend: false
-                    }, void 0, false, {
-                        fileName: "src/components/AltHome.tsx",
-                        lineNumber: 100,
-                        columnNumber: 9
-                    }, undefined),
-                    /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)((0, _screenReaderTable.ScreenReaderTable), {
-                        caption: kPercentage.title,
-                        data: [
-                            {
-                                name: 'K%',
-                                values: (0, _averagesFull.averages)['K%']
-                            }
-                        ]
-                    }, void 0, false, {
-                        fileName: "src/components/AltHome.tsx",
-                        lineNumber: 107,
-                        columnNumber: 9
-                    }, undefined),
-                    /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("p", {
-                        children: [
-                            "If we look at Cease\u2019s strikeout rate , it\u2019s obvious that having little to no facial hair is a poor choice. Strikeouts tick way up once the \u2019stache appears on the scene, and stay up. (Interestingly, the",
-                            ' ',
-                            /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("a", {
-                                href: "https://stachecast.lol/mountain2.jpg",
-                                target: "_blank",
-                                rel: "noreferrer",
-                                children: "extremely long beard"
-                            }, void 0, false, {
-                                fileName: "src/components/AltHome.tsx",
-                                lineNumber: 116,
-                                columnNumber: 11
-                            }, undefined),
-                            ' ',
-                            "does best here... I can\u2019t explain this.)"
-                        ]
-                    }, void 0, true, {
-                        fileName: "src/components/AltHome.tsx",
-                        lineNumber: 111,
-                        columnNumber: 9
-                    }, undefined),
-                    /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("p", {
-                        children: [
-                            "By Bill James\u2019",
-                            ' ',
-                            /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("a", {
-                                href: "https://www.baseball-reference.com/glossary/game-score/",
-                                children: "Game Score"
-                            }, void 0, false, {
-                                fileName: "src/components/AltHome.tsx",
-                                lineNumber: 127,
-                                columnNumber: 11
-                            }, undefined),
-                            ", the longer-but-not-longest beard does best both by average and",
-                            ' ',
-                            /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("a", {
-                                href: "https://www.baseball-reference.com/boxes/BOS/BOS202607250.shtml",
-                                children: "highest score"
-                            }, void 0, false, {
-                                fileName: "src/components/AltHome.tsx",
-                                lineNumber: 131,
-                                columnNumber: 11
-                            }, undefined),
-                            ":"
-                        ]
-                    }, void 0, true, {
-                        fileName: "src/components/AltHome.tsx",
-                        lineNumber: 125,
-                        columnNumber: 9
-                    }, undefined),
-                    /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)((0, _barChart.BarChart), {
-                        ariaLabel: gameScore.title,
-                        data: (0, _newChartData.gameScoreData),
-                        legendXMin: gameScore.legendXMin,
-                        labelImagesSources: (0, _newChartData.newLabelImagesSources),
-                        title: gameScore.title
-                    }, void 0, false, {
-                        fileName: "src/components/AltHome.tsx",
-                        lineNumber: 136,
-                        columnNumber: 9
-                    }, undefined),
-                    /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)((0, _screenReaderTable.ScreenReaderTable), {
-                        caption: gameScore.title,
-                        data: [
-                            {
-                                name: 'Average',
-                                values: (0, _averagesFull.averages)['Game score']
-                            },
-                            {
-                                name: 'Highest',
-                                values: (0, _averagesFull.averages)['Game score max']
-                            }
-                        ]
-                    }, void 0, false, {
-                        fileName: "src/components/AltHome.tsx",
-                        lineNumber: 143,
-                        columnNumber: 9
-                    }, undefined),
-                    /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("p", {
-                        children: [
-                            "This makes sense: in 2026, some of Cease\u2019s best games were long-beard outings, including a",
-                            ' ',
-                            /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("a", {
-                                href: "https://www.mlb.com/news/dylan-cease-pitches-complete-game-shutout-al-cy-young-award-case",
-                                target: "_blank",
-                                rel: "noreferrer",
-                                children: "complete game shutout"
-                            }, void 0, false, {
-                                fileName: "src/components/AltHome.tsx",
-                                lineNumber: 153,
-                                columnNumber: 11
-                            }, undefined),
-                            ' ',
-                            "and two no-hit bids that lasted into the 7th or later."
-                        ]
-                    }, void 0, true, {
-                        fileName: "src/components/AltHome.tsx",
-                        lineNumber: 150,
-                        columnNumber: 9
-                    }, undefined),
-                    /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("p", {
-                        children: [
-                            "By FanGraphs\u2019 ",
-                            /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("s", {
-                                children: "Scruff+"
-                            }, void 0, false, {
-                                fileName: "src/components/AltHome.tsx",
-                                lineNumber: 163,
-                                columnNumber: 31
-                            }, undefined),
-                            ", sorry,",
-                            ' ',
-                            /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("a", {
-                                href: "https://library.fangraphs.com/pitching/stuff-location-and-pitching-primer/",
-                                children: "Stuff+"
-                            }, void 0, false, {
-                                fileName: "src/components/AltHome.tsx",
-                                lineNumber: 164,
-                                columnNumber: 11
-                            }, undefined),
-                            ", all of the \u2019stache styles and that longer beard all do pretty well, although they are once again slightly beaten by the really unruly beard. (Seriously, what\u2019s going on with that?)"
-                        ]
-                    }, void 0, true, {
-                        fileName: "src/components/AltHome.tsx",
-                        lineNumber: 162,
-                        columnNumber: 9
-                    }, undefined),
-                    /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)((0, _barChart.BarChart), {
-                        ariaLabel: stuffPlus.title,
-                        data: (0, _newChartData.stuffPlusData),
-                        labelImagesSources: (0, _newChartData.newLabelImagesSources),
-                        title: stuffPlus.title,
-                        showLegend: false
-                    }, void 0, false, {
-                        fileName: "src/components/AltHome.tsx",
-                        lineNumber: 171,
-                        columnNumber: 9
-                    }, undefined),
-                    /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)((0, _screenReaderTable.ScreenReaderTable), {
-                        caption: stuffPlus.title,
-                        data: [
-                            {
-                                name: 'Stuff+',
-                                values: (0, _fangraphs.stuffs)
-                            }
-                        ]
-                    }, void 0, false, {
-                        fileName: "src/components/AltHome.tsx",
-                        lineNumber: 178,
-                        columnNumber: 9
-                    }, undefined),
-                    /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("p", {
-                        children: "Not looking great for \u201Cclean shaven\u201D so far, either."
-                    }, void 0, false, {
-                        fileName: "src/components/AltHome.tsx",
-                        lineNumber: 182,
-                        columnNumber: 9
-                    }, undefined),
-                    /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("p", {
-                        children: "Pitch velo, however, makes things a little less obvious... "
-                    }, void 0, false, {
-                        fileName: "src/components/AltHome.tsx",
-                        lineNumber: 183,
-                        columnNumber: 9
-                    }, undefined),
-                    /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)((0, _barChart.BarChart), {
-                        ariaLabel: velo.title,
-                        data: (0, _newChartData.veloData),
-                        legendXMin: velo.legendXMin,
-                        labelImagesSources: (0, _newChartData.newLabelImagesSources),
-                        title: velo.title
-                    }, void 0, false, {
-                        fileName: "src/components/AltHome.tsx",
-                        lineNumber: 184,
-                        columnNumber: 9
-                    }, undefined),
-                    /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)((0, _screenReaderTable.ScreenReaderTable), {
-                        caption: velo.title,
-                        data: [
-                            {
-                                name: 'Four-seam',
-                                values: (0, _averagesFull.averages)['4 seam']
-                            },
-                            {
-                                name: 'Sinker',
-                                values: (0, _averagesFull.averages)['Sinker']
-                            }
-                        ]
-                    }, void 0, false, {
-                        fileName: "src/components/AltHome.tsx",
-                        lineNumber: 191,
-                        columnNumber: 9
-                    }, undefined),
-                    /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)((0, _barChart.BarChart), {
-                        ariaLabel: breaking.title,
-                        data: (0, _newChartData.breakingVeloData),
-                        labelImagesSources: (0, _newChartData.newLabelImagesSources),
-                        title: breaking.title
-                    }, void 0, false, {
-                        fileName: "src/components/AltHome.tsx",
-                        lineNumber: 198,
-                        columnNumber: 9
-                    }, undefined),
-                    /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)((0, _screenReaderTable.ScreenReaderTable), {
-                        caption: breaking.title,
-                        data: [
-                            {
-                                name: 'Slider',
-                                values: (0, _averagesFull.averages)['Slider']
-                            },
-                            {
-                                name: 'Sweeper',
-                                values: (0, _averagesFull.averages)['Sweeper']
-                            },
-                            {
-                                name: 'Knuckle curve',
-                                values: (0, _averagesFull.averages)['Knuckle curve']
-                            }
-                        ]
-                    }, void 0, false, {
-                        fileName: "src/components/AltHome.tsx",
-                        lineNumber: 204,
-                        columnNumber: 9
-                    }, undefined),
-                    /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("p", {
-                        children: "Turns out that being clean shaven is not bad for Cease in the velo department\u2014the four-seamer is about as fast as it gets in those appearances. But the \u2019stache-n-patch look is coming out pretty well across all our metrics so far: the hardest slider, the hardest four-seamer, nearly the best Stuff+..."
-                    }, void 0, false, {
-                        fileName: "src/components/AltHome.tsx",
-                        lineNumber: 212,
-                        columnNumber: 9
-                    }, undefined),
-                    /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("p", {
-                        children: [
-                            "Of course, when doing rigorous shavermetric analysis, it\u2019s also very important to know the sample sizes you\u2019re working with.",
-                            ' '
-                        ]
-                    }, void 0, true, {
-                        fileName: "src/components/AltHome.tsx",
-                        lineNumber: 219,
-                        columnNumber: 9
-                    }, undefined),
-                    /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)((0, _barChart.BarChart), {
-                        ariaLabel: appearances.title,
-                        data: (0, _newChartData.occurrenceData),
-                        labelImagesSources: (0, _newChartData.newLabelImagesSources),
-                        title: appearances.title,
-                        showLegend: false
-                    }, void 0, false, {
-                        fileName: "src/components/AltHome.tsx",
-                        lineNumber: 224,
-                        columnNumber: 9
-                    }, undefined),
-                    /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)((0, _screenReaderTable.ScreenReaderTable), {
-                        caption: appearances.title,
-                        data: [
-                            {
-                                name: 'Appearances',
-                                values: (0, _velocities.starts)
-                            }
-                        ]
-                    }, void 0, false, {
-                        fileName: "src/components/AltHome.tsx",
-                        lineNumber: 231,
-                        columnNumber: 9
-                    }, undefined)
-                ]
-            }, void 0, true, {
-                fileName: "src/components/AltHome.tsx",
-                lineNumber: 99,
-                columnNumber: 7
-            }, undefined),
-            /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("p", {
-                children: [
-                    "We\u2019re looking at ",
-                    (0, _newChartData.totalStarts),
-                    " appearances over 8 seasons, and the \u2019stache styles make up the majority of those\u2014Cease is clean-shaven by far the least often of any style, which explains why it freaked the Padres out so much."
-                ]
-            }, void 0, true, {
-                fileName: "src/components/AltHome.tsx",
-                lineNumber: 236,
-                columnNumber: 7
-            }, undefined),
-            /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("p", {
-                children: "So, after all this, what can we conclude?"
-            }, void 0, false, {
-                fileName: "src/components/AltHome.tsx",
-                lineNumber: 242,
-                columnNumber: 7
-            }, undefined),
-            /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("p", {
-                children: [
-                    "As we\u2019ve seen, the \u2019stache & patch performs very respectably on many metrics, including velocity and ",
-                    /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("em", {
-                        children: "stuff"
-                    }, void 0, false, {
-                        fileName: "src/components/AltHome.tsx",
-                        lineNumber: 245,
-                        columnNumber: 49
-                    }, undefined),
-                    "; it makes sense that Cease returns to that well so often. It\u2019s working."
-                ]
-            }, void 0, true, {
-                fileName: "src/components/AltHome.tsx",
-                lineNumber: 243,
-                columnNumber: 7
-            }, undefined),
-            /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("p", {
-                children: "On the other hand, the respectably-long beard outdoes everything else on things like high strikeout rate and generally going deep into a game."
-            }, void 0, false, {
-                fileName: "src/components/AltHome.tsx",
-                lineNumber: 248,
-                columnNumber: 7
-            }, undefined),
-            /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("p", {
-                children: [
-                    ' ',
-                    "So, if a certain variably-hirsute pitcher is reading this: if you want the best of both worlds, there might be one as-yet-untested option that lets you have your cake and eat it too..."
-                ]
-            }, void 0, true, {
-                fileName: "src/components/AltHome.tsx",
-                lineNumber: 252,
-                columnNumber: 7
-            }, undefined),
-            /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("div", {
-                className: "intro-images",
-                children: [
-                    /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("img", {
-                        className: "mobile-hidden",
-                        src: (0, _wolverineJpgDefault.default),
-                        alt: "Hugh Jackman as Wolverine with mutton chops"
-                    }, void 0, false, {
-                        fileName: "src/components/AltHome.tsx",
-                        lineNumber: 259,
-                        columnNumber: 9
-                    }, undefined),
-                    /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("img", {
-                        src: (0, _muttonchopsJpgDefault.default),
-                        alt: "A colourized photo of a Victorian man with mutton chops and a mustache"
-                    }, void 0, false, {
-                        fileName: "src/components/AltHome.tsx",
-                        lineNumber: 264,
-                        columnNumber: 9
-                    }, undefined),
-                    /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("img", {
-                        src: (0, _lemmyJpgDefault.default),
-                        alt: "Lemmy with mutton chops"
-                    }, void 0, false, {
-                        fileName: "src/components/AltHome.tsx",
-                        lineNumber: 268,
-                        columnNumber: 9
-                    }, undefined)
-                ]
-            }, void 0, true, {
-                fileName: "src/components/AltHome.tsx",
-                lineNumber: 258,
-                columnNumber: 7
-            }, undefined),
-            /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("p", {
-                children: "I\u2019m just saying, the 2027 Cy Young is within your reach. Think about it. \u26BE\uFE0F"
-            }, void 0, false, {
-                fileName: "src/components/AltHome.tsx",
-                lineNumber: 270,
-                columnNumber: 7
-            }, undefined),
-            /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("hr", {}, void 0, false, {
-                fileName: "src/components/AltHome.tsx",
-                lineNumber: 274,
-                columnNumber: 7
-            }, undefined),
-            /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("footer", {
-                children: [
-                    /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("p", {
-                        children: [
-                            /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("span", {
-                                children: [
-                                    /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("sup", {
-                                        children: "1"
-                                    }, void 0, false, {
-                                        fileName: "src/components/AltHome.tsx",
-                                        lineNumber: 278,
-                                        columnNumber: 13
-                                    }, undefined),
-                                    " In 2026,",
-                                    ' ',
-                                    /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("a", {
-                                        href: "https://baseballsavant.mlb.com/statcast_search?hfAB=home%5C.%5C.run%7C&hfGT=R%7C&hfSea=2026%7C&player_type=batter&batters_lookup%5B%5D=670541&group_by=name&sort_col=launch_angle&sort_order=desc&chk_stats_launch_angle=on#results",
-                                        children: "Savant says"
-                                    }, void 0, false, {
-                                        fileName: "src/components/AltHome.tsx",
-                                        lineNumber: 279,
-                                        columnNumber: 13
-                                    }, undefined),
-                                    ' ',
-                                    "it was 29\xb0.\xa0",
-                                    /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("a", {
-                                        href: "#note1",
-                                        id: "ref1",
-                                        children: "\u21A9"
-                                    }, void 0, false, {
-                                        fileName: "src/components/AltHome.tsx",
-                                        lineNumber: 283,
-                                        columnNumber: 13
-                                    }, undefined)
-                                ]
-                            }, void 0, true, {
-                                fileName: "src/components/AltHome.tsx",
-                                lineNumber: 277,
-                                columnNumber: 11
-                            }, undefined),
-                            /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("br", {}, void 0, false, {
-                                fileName: "src/components/AltHome.tsx",
-                                lineNumber: 287,
-                                columnNumber: 11
-                            }, undefined),
-                            /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("span", {
-                                children: [
-                                    /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("sup", {
-                                        children: "2"
-                                    }, void 0, false, {
-                                        fileName: "src/components/AltHome.tsx",
-                                        lineNumber: 289,
-                                        columnNumber: 13
-                                    }, undefined),
-                                    " Are you kidding me, I\u2019m not doing that.\xa0",
-                                    /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("a", {
-                                        href: "#note2",
-                                        id: "ref2",
-                                        children: "\u21A9"
-                                    }, void 0, false, {
-                                        fileName: "src/components/AltHome.tsx",
-                                        lineNumber: 290,
-                                        columnNumber: 13
-                                    }, undefined)
-                                ]
-                            }, void 0, true, {
-                                fileName: "src/components/AltHome.tsx",
-                                lineNumber: 288,
-                                columnNumber: 11
-                            }, undefined)
-                        ]
-                    }, void 0, true, {
-                        fileName: "src/components/AltHome.tsx",
-                        lineNumber: 276,
-                        columnNumber: 9
-                    }, undefined),
-                    /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("p", {
-                        children: /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("em", {
-                            children: "Data includes all MLB regular season, postseason, and All-Star Game appearances, 2019-2026."
-                        }, void 0, false, {
-                            fileName: "src/components/AltHome.tsx",
-                            lineNumber: 296,
-                            columnNumber: 11
-                        }, undefined)
-                    }, void 0, false, {
-                        fileName: "src/components/AltHome.tsx",
-                        lineNumber: 295,
-                        columnNumber: 9
-                    }, undefined),
-                    /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("hr", {}, void 0, false, {
-                        fileName: "src/components/AltHome.tsx",
-                        lineNumber: 301,
-                        columnNumber: 9
-                    }, undefined),
-                    /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("p", {
-                        children: [
-                            "Brought to you by",
-                            ' ',
-                            /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("a", {
-                                href: "https://bsky.app/profile/ruhee.ca",
-                                children: "Ruhee"
-                            }, void 0, false, {
-                                fileName: "src/components/AltHome.tsx",
-                                lineNumber: 304,
-                                columnNumber: 11
-                            }, undefined),
-                            ", the stupid brain behind the",
-                            ' ',
-                            /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("a", {
-                                href: "https://nationalpost.com/sports/baseball/mlb/toronto-blue-jays-fan-created-a-david-price-nickname-generator-and-the-ace-thought-it-was-pretty-funny",
-                                children: "David Price Nickname Generator"
-                            }, void 0, false, {
-                                fileName: "src/components/AltHome.tsx",
-                                lineNumber: 306,
-                                columnNumber: 11
-                            }, undefined),
-                            ' ',
-                            "and the Stanton Strikeout Tracker.",
-                            ' '
-                        ]
-                    }, void 0, true, {
-                        fileName: "src/components/AltHome.tsx",
-                        lineNumber: 302,
-                        columnNumber: 9
-                    }, undefined),
-                    /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)((0, _reactRouterDom.Link), {
-                        to: "credits",
-                        children: "Data and photo credits are here"
-                    }, void 0, false, {
-                        fileName: "src/components/AltHome.tsx",
-                        lineNumber: 311,
-                        columnNumber: 9
-                    }, undefined),
-                    ", and",
-                    ' ',
-                    /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)((0, _reactRouterDom.Link), {
-                        to: "release-notes",
-                        children: "release notes here"
-                    }, void 0, false, {
-                        fileName: "src/components/AltHome.tsx",
-                        lineNumber: 312,
-                        columnNumber: 9
-                    }, undefined),
-                    ". You can also",
-                    ' ',
-                    /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("a", {
-                        href: "mailto:ruhee.dewji@gmail.com",
-                        children: "email me"
-                    }, void 0, false, {
-                        fileName: "src/components/AltHome.tsx",
-                        lineNumber: 313,
-                        columnNumber: 9
-                    }, undefined),
-                    ".",
-                    /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("p", {
-                        children: "Sincerest and most sheepish apologies to Dylan Cease. \uD83D\uDC51"
-                    }, void 0, false, {
-                        fileName: "src/components/AltHome.tsx",
-                        lineNumber: 314,
-                        columnNumber: 9
-                    }, undefined)
-                ]
-            }, void 0, true, {
-                fileName: "src/components/AltHome.tsx",
-                lineNumber: 275,
-                columnNumber: 7
-            }, undefined)
-        ]
-    }, void 0, true, {
-        fileName: "src/components/AltHome.tsx",
-        lineNumber: 39,
-        columnNumber: 5
-    }, undefined);
-};
-_c = AltHome;
-var _c;
-$RefreshReg$(_c, "AltHome");
-
-  $parcel$ReactRefreshHelpers$3e7a.postlude(module);
-} finally {
-  globalThis.$RefreshReg$ = prevRefreshReg;
-  globalThis.$RefreshSig$ = prevRefreshSig;
-}
-},{"react/jsx-dev-runtime":"dVPUn","react-router-dom":"fKeYf","../data/newChartData":"7aXpw","../data/averages-full":"9vTnr","../data/fangraphs":"1Lfm6","../data/velocities":"jJjyu","./charts/BarChart":"fsRKI","url:../assets/v2-graph/stache-only.jpg":"247IT","url:../assets/v2-graph/patch.jpg":"52e0m","url:../assets/v2-graph/stubble-stache.jpg":"16gGb","url:../assets/v2-graph/full-new.jpg":"8qPsW","url:../assets/v2-graph/long-new.jpg":"8mgIG","url:../assets/v2-graph/short-stache.jpg":"j22uJ","url:../assets/v2-graph/mountain.jpg":"ieFwn","url:../assets/muttonchops.jpg":"7FeNt","url:../assets/wolverine.jpg":"fmYJ2","url:../assets/lemmy.jpg":"d2GiI","./ScreenReaderTable":"hFuOT","@parcel/transformer-js/src/esmodule-helpers.js":"jnFvT","@parcel/transformer-react-refresh-wrap/lib/helpers/helpers.js":"7h6Pi"}],"7aXpw":[function(require,module,exports,__globalThis) {
-// chartData.ts is the prod 2026 stuff, leave that alone while tinkering.
-// this will eventually replace it.
-var parcelHelpers = require("@parcel/transformer-js/src/esmodule-helpers.js");
-parcelHelpers.defineInteropFlag(exports);
-parcelHelpers.export(exports, "newLabelImagesSources", ()=>newLabelImagesSources);
-parcelHelpers.export(exports, "breakingVeloData", ()=>breakingVeloData);
-parcelHelpers.export(exports, "gameScoreData", ()=>gameScoreData);
-parcelHelpers.export(exports, "k9data", ()=>k9data);
-parcelHelpers.export(exports, "kPercentageData", ()=>kPercentageData);
-parcelHelpers.export(exports, "veloData", ()=>veloData);
-parcelHelpers.export(exports, "occurrenceData", ()=>occurrenceData);
-parcelHelpers.export(exports, "stuffPlusData", ()=>stuffPlusData);
-parcelHelpers.export(exports, "newChartConfig", ()=>newChartConfig);
-parcelHelpers.export(exports, "totalStarts", ()=>totalStarts);
-var _averagesFull = require("./averages-full");
-var _velocities = require("./velocities");
-var _cleanJpg = require("url:../assets/v2-graph/clean.jpg");
-var _cleanJpgDefault = parcelHelpers.interopDefault(_cleanJpg);
-var _stubbleJpg = require("url:../assets/v2-graph/stubble.jpg");
-var _stubbleJpgDefault = parcelHelpers.interopDefault(_stubbleJpg);
-var _stacheOnlyJpg = require("url:../assets/v2-graph/stache-only.jpg");
-var _stacheOnlyJpgDefault = parcelHelpers.interopDefault(_stacheOnlyJpg);
-var _patchJpg = require("url:../assets/v2-graph/patch.jpg");
-var _patchJpgDefault = parcelHelpers.interopDefault(_patchJpg);
-var _stubbleStacheJpg = require("url:../assets/v2-graph/stubble-stache.jpg");
-var _stubbleStacheJpgDefault = parcelHelpers.interopDefault(_stubbleStacheJpg);
-var _shortStacheJpg = require("url:../assets/v2-graph/short-stache.jpg");
-var _shortStacheJpgDefault = parcelHelpers.interopDefault(_shortStacheJpg);
-var _shortNewJpg = require("url:../assets/v2-graph/short-new.jpg");
-var _shortNewJpgDefault = parcelHelpers.interopDefault(_shortNewJpg);
-var _fullNewJpg = require("url:../assets/v2-graph/full-new.jpg");
-var _fullNewJpgDefault = parcelHelpers.interopDefault(_fullNewJpg);
-var _longNewJpg = require("url:../assets/v2-graph/long-new.jpg");
-var _longNewJpgDefault = parcelHelpers.interopDefault(_longNewJpg);
-var _mountainJpg = require("url:../assets/v2-graph/mountain.jpg");
-var _mountainJpgDefault = parcelHelpers.interopDefault(_mountainJpg);
-var _placeholderPng = require("url:../assets/placeholder.png");
-var _placeholderPngDefault = parcelHelpers.interopDefault(_placeholderPng);
-var _fangraphs = require("./fangraphs");
-const labelImages = {
-    'Clean shaven': (0, _cleanJpgDefault.default),
-    Stubble: (0, _stubbleJpgDefault.default),
-    'Stache only': (0, _stacheOnlyJpgDefault.default),
-    'Stache + soul patch': (0, _patchJpgDefault.default),
-    'Stubble + stache': (0, _stubbleStacheJpgDefault.default),
-    'Short beard + stache': (0, _shortStacheJpgDefault.default),
-    'Short beard': (0, _shortNewJpgDefault.default),
-    'Full beard': (0, _fullNewJpgDefault.default),
-    'Long beard': (0, _longNewJpgDefault.default),
-    'Mountain man beard': (0, _mountainJpgDefault.default)
-};
-const newLabelImagesSources = (0, _velocities.formats).map((format)=>labelImages[format] || (0, _placeholderPngDefault.default));
-const breakingVeloData = {
-    labels: (0, _velocities.formats),
-    datasets: [
-        {
-            label: 'Slider',
-            data: (0, _velocities.velocities)['Slider'],
-            backgroundColor: 'rgba(166, 36, 189, 0.5)',
-            borderWidth: 1,
-            borderColor: 'rgb(166, 36, 189)'
-        },
-        {
-            label: 'Sweeper',
-            data: (0, _velocities.velocities)['Sweeper'],
-            backgroundColor: 'rgba(189, 166, 36, 0.5)',
-            borderWidth: 1,
-            borderColor: 'rgb(189, 166, 36)'
-        },
-        {
-            label: 'Knuckle Curve',
-            data: (0, _velocities.velocities)['Knuckle Curve'],
-            backgroundColor: 'rgba(36, 189, 166, 0.5)',
-            borderWidth: 1,
-            borderColor: 'rgb(36, 189, 166, 1)'
-        }
-    ]
-};
-const gameScoreData = {
-    labels: (0, _velocities.formats),
-    datasets: [
-        {
-            label: 'Average',
-            data: (0, _averagesFull.averages)['Game score'],
-            backgroundColor: 'rgba(140, 36, 97, 0.5)',
-            borderColor: 'rgba(140, 36, 97, 1)',
-            borderWidth: 1
-        },
-        {
-            label: 'Highest',
-            data: (0, _averagesFull.averages)['Game score max'],
-            backgroundColor: 'rgba(36, 140, 131, 0.5)',
-            borderColor: 'rgba(36, 140, 131, 1)',
-            borderWidth: 1
-        }
-    ]
-};
-const k9data = {
-    labels: (0, _velocities.formats),
-    datasets: [
-        {
-            label: 'K/9',
-            data: (0, _averagesFull.averages)['K/9'],
-            backgroundColor: 'rgba(6, 86, 61, 0.5)',
-            borderColor: 'rgba(6, 86, 61, 1)',
-            borderWidth: 1
-        }
-    ]
-};
-const kPercentageData = {
-    labels: (0, _velocities.formats),
-    datasets: [
-        {
-            label: 'K%',
-            data: (0, _averagesFull.averages)['K%'],
-            backgroundColor: 'rgba(35, 83, 71, 0.5)',
-            borderColor: 'rgba(35, 83, 71, 1)',
-            borderWidth: 1
-        }
-    ]
-};
-const veloData = {
-    labels: (0, _velocities.formats),
-    datasets: [
-        {
-            label: 'Four-seam',
-            data: (0, _velocities.velocities)['4-Seam Fastball'],
-            backgroundColor: 'rgba(158, 39, 57, 0.5)',
-            borderColor: 'rgb(158, 39, 57)',
-            borderWidth: 1
-        },
-        {
-            label: 'Sinker',
-            data: (0, _velocities.velocities)['Sinker'],
-            backgroundColor: 'rgba(39, 116, 158, 0.5)',
-            borderColor: 'rgb(39, 116, 158)',
-            borderWidth: 1
-        }
-    ]
-};
-const occurrenceData = {
-    labels: (0, _velocities.formats),
-    datasets: [
-        {
-            label: 'Appearances',
-            data: (0, _velocities.starts),
-            backgroundColor: 'rgba(113, 89, 123, 0.5)',
-            borderColor: 'rgba(113, 89, 123, 1)',
-            borderWidth: 1
-        }
-    ]
-};
-const stuffPlusData = {
-    labels: (0, _velocities.formats),
-    datasets: [
-        {
-            label: 'Stuff+',
-            data: (0, _fangraphs.stuffs),
-            backgroundColor: 'rgba(80, 174, 38, 0.5)',
-            borderWidth: 1,
-            borderColor: 'rgba(80, 174, 38, 1)'
-        }
-    ]
-};
-const newChartConfig = {
-    velo: {
-        legendXMin: 94,
-        title: 'Average Fastball Velocity'
-    },
-    breaking: {
-        title: 'Average Breaking Ball Velocity'
-    },
-    gameScore: {
-        legendXMin: 30,
-        title: 'Game Scores'
-    },
-    k9: {
-        legendXMin: 7,
-        title: 'Strikeouts/9'
-    },
-    kPercentage: {
-        title: 'Strikeout %'
-    },
-    stuffPlus: {
-        title: 'Stuff+ by style'
-    },
-    appearances: {
-        title: 'Appearances per style'
-    }
-};
-const totalStarts = (0, _velocities.starts).reduce((acc, curr)=>acc + curr, 0);
-
-},{"./averages-full":"9vTnr","./velocities":"jJjyu","url:../assets/v2-graph/clean.jpg":"liWxO","url:../assets/v2-graph/stubble.jpg":"bu6iq","url:../assets/v2-graph/stache-only.jpg":"247IT","url:../assets/v2-graph/patch.jpg":"52e0m","url:../assets/v2-graph/stubble-stache.jpg":"16gGb","url:../assets/v2-graph/short-stache.jpg":"j22uJ","url:../assets/v2-graph/short-new.jpg":"fLi34","url:../assets/v2-graph/full-new.jpg":"8qPsW","url:../assets/v2-graph/long-new.jpg":"8mgIG","url:../assets/v2-graph/mountain.jpg":"ieFwn","url:../assets/placeholder.png":"jLmyh","./fangraphs":"1Lfm6","@parcel/transformer-js/src/esmodule-helpers.js":"jnFvT"}],"9vTnr":[function(require,module,exports,__globalThis) {
-// Generated by convertCsv.js from averages-full.csv. Do not edit by hand.
-var parcelHelpers = require("@parcel/transformer-js/src/esmodule-helpers.js");
-parcelHelpers.defineInteropFlag(exports);
-parcelHelpers.export(exports, "formats", ()=>formats);
-parcelHelpers.export(exports, "averages", ()=>averages);
-const formats = [
-    'Clean shaven',
-    'Stubble',
-    'Stache only',
-    'Stache + soul patch',
-    'Stubble + stache',
-    'Short beard + stache',
-    'Short beard',
-    'Full beard',
-    'Long beard',
-    'Mountain man beard'
-];
-const averages = {
-    '4 seam': [
-        97.1,
-        96.5,
-        96.6,
-        97.1,
-        96.3,
-        96.1,
-        96.8,
-        96.8,
-        96.7,
-        97
-    ],
-    Sinker: [
-        95.6,
-        96.2,
-        96.1,
-        96,
-        96.8,
-        95.7,
-        96.4,
-        95.9,
-        95.3,
-        95.5
-    ],
-    Slider: [
-        85.9,
-        85,
-        87.4,
-        88.2,
-        87.5,
-        87.3,
-        85.8,
-        86.6,
-        87.3,
-        87.8
-    ],
-    Sweeper: [
-        83.5,
-        84.7,
-        84.6,
-        82.6,
-        84.6,
-        84.6,
-        84.7,
-        83.7,
-        82.9,
-        83.3
-    ],
-    Change: [
-        81.3,
-        81,
-        77,
-        78,
-        74.8,
-        75.1,
-        81.5,
-        80.2,
-        75.9,
-        76.9
-    ],
-    'Knuckle curve': [
-        80.1,
-        79.4,
-        81.2,
-        82,
-        81.6,
-        80.7,
-        79.4,
-        80.5,
-        81.1,
-        80.1
-    ],
-    'Game score': [
-        42,
-        51,
-        57,
-        55,
-        59,
-        44,
-        52,
-        53,
-        62,
-        53
-    ],
-    'Game score max': [
-        50,
-        76,
-        90,
-        93,
-        81,
-        68,
-        80,
-        79,
-        94,
-        72
-    ],
-    'K/9': [
-        8.41,
-        8.2,
-        11.39,
-        11.17,
-        10.97,
-        11.94,
-        10.98,
-        11.13,
-        11.66,
-        12.32
-    ],
-    'K%': [
-        20.65,
-        20.9,
-        30.03,
-        29.84,
-        29.2,
-        28,
-        27.89,
-        29.24,
-        32.44,
-        32.64
-    ]
-};
-
-},{"@parcel/transformer-js/src/esmodule-helpers.js":"jnFvT"}],"jJjyu":[function(require,module,exports,__globalThis) {
-// Generated by buildData.js from the Savant pitch files. Do not edit by hand.
-// Accumulates all pitches of a given type for a given format and then averages them
-var parcelHelpers = require("@parcel/transformer-js/src/esmodule-helpers.js");
-parcelHelpers.defineInteropFlag(exports);
-parcelHelpers.export(exports, "formats", ()=>formats);
-parcelHelpers.export(exports, "velocities", ()=>velocities);
-parcelHelpers.export(exports, "pitchCounts", ()=>pitchCounts);
-parcelHelpers.export(exports, "starts", ()=>starts);
-const formats = [
-    'Clean shaven',
-    'Stubble',
-    'Stache only',
-    'Stache + soul patch',
-    'Stubble + stache',
-    'Short beard + stache',
-    'Short beard',
-    'Full beard',
-    'Long beard',
-    'Mountain man beard'
-];
-const velocities = {
-    '4-Seam Fastball': [
-        97.1,
-        96.3,
-        96.6,
-        97.1,
-        96.4,
-        96.1,
-        96.7,
-        96.8,
-        96.7,
-        97
-    ],
-    Changeup: [
-        82.7,
-        79.6,
-        76.8,
-        82,
-        75.6,
-        76.8,
-        82.1,
-        80.4,
-        78.6,
-        77.7
-    ],
-    Cutter: [
-        null,
-        null,
-        null,
-        null,
-        91,
-        null,
-        null,
-        null,
-        92,
-        91.3
-    ],
-    'Knuckle Curve': [
-        79.7,
-        79.5,
-        81,
-        82.1,
-        81.2,
-        80.7,
-        79.7,
-        80.3,
-        80.9,
-        80.3
-    ],
-    Sinker: [
-        95.7,
-        96.2,
-        95.9,
-        96,
-        96.4,
-        96,
-        96.7,
-        95.8,
-        95.2,
-        95.6
-    ],
-    Slider: [
-        86.5,
-        85.6,
-        87.4,
-        88.1,
-        87.4,
-        87.4,
-        86.1,
-        86.9,
-        87.3,
-        87.9
-    ],
-    Sweeper: [
-        83.4,
-        84.6,
-        84.4,
-        82.8,
-        84.9,
-        84.6,
-        84.6,
-        83.9,
-        83.1,
-        84.3
-    ]
-};
-const pitchCounts = {
-    '4-Seam Fastball': [
-        185,
-        444,
-        1957,
-        1389,
-        1003,
-        531,
-        811,
-        1123,
-        1205,
-        412
-    ],
-    Changeup: [
-        27,
-        78,
-        118,
-        149,
-        26,
-        36,
-        174,
-        229,
-        156,
-        64
-    ],
-    Cutter: [
-        0,
-        0,
-        0,
-        0,
-        2,
-        0,
-        0,
-        0,
-        14,
-        3
-    ],
-    'Knuckle Curve': [
-        60,
-        146,
-        609,
-        290,
-        284,
-        185,
-        223,
-        311,
-        335,
-        106
-    ],
-    Sinker: [
-        15,
-        12,
-        77,
-        110,
-        25,
-        27,
-        49,
-        51,
-        51,
-        22
-    ],
-    Slider: [
-        88,
-        316,
-        1858,
-        1312,
-        967,
-        462,
-        460,
-        857,
-        998,
-        370
-    ],
-    Sweeper: [
-        2,
-        4,
-        59,
-        148,
-        13,
-        17,
-        6,
-        25,
-        82,
-        19
-    ]
-};
-const starts = [
-    4,
-    11,
-    48,
-    36,
-    24,
-    13,
-    19,
-    27,
-    29,
-    12
-];
-
-},{"@parcel/transformer-js/src/esmodule-helpers.js":"jnFvT"}],"liWxO":[function(require,module,exports,__globalThis) {
-module.exports = module.bundle.resolve("clean.9f165e38.jpg") + "?" + Date.now();
-
-},{}],"bu6iq":[function(require,module,exports,__globalThis) {
-module.exports = module.bundle.resolve("stubble.b0c1b34a.jpg") + "?" + Date.now();
-
-},{}],"247IT":[function(require,module,exports,__globalThis) {
-module.exports = module.bundle.resolve("stache-only.ed2175d2.jpg") + "?" + Date.now();
-
-},{}],"52e0m":[function(require,module,exports,__globalThis) {
-module.exports = module.bundle.resolve("patch.a3695820.jpg") + "?" + Date.now();
-
-},{}],"16gGb":[function(require,module,exports,__globalThis) {
-module.exports = module.bundle.resolve("stubble-stache.756670e3.jpg") + "?" + Date.now();
-
-},{}],"j22uJ":[function(require,module,exports,__globalThis) {
-module.exports = module.bundle.resolve("short-stache.517f5ef3.jpg") + "?" + Date.now();
-
-},{}],"fLi34":[function(require,module,exports,__globalThis) {
-module.exports = module.bundle.resolve("short-new.60aff6de.jpg") + "?" + Date.now();
-
-},{}],"8qPsW":[function(require,module,exports,__globalThis) {
-module.exports = module.bundle.resolve("full-new.a5135347.jpg") + "?" + Date.now();
-
-},{}],"8mgIG":[function(require,module,exports,__globalThis) {
-module.exports = module.bundle.resolve("long-new.79f8e49c.jpg") + "?" + Date.now();
-
-},{}],"ieFwn":[function(require,module,exports,__globalThis) {
-module.exports = module.bundle.resolve("mountain.469b21c7.jpg") + "?" + Date.now();
-
-},{}],"jLmyh":[function(require,module,exports,__globalThis) {
-module.exports = module.bundle.resolve("placeholder.0f8d4211.png") + "?" + Date.now();
-
-},{}],"1Lfm6":[function(require,module,exports,__globalThis) {
-// Generated by buildFangraphsData.js from FG Advanced Pitching game log export. Do not edit by hand.
-var parcelHelpers = require("@parcel/transformer-js/src/esmodule-helpers.js");
-parcelHelpers.defineInteropFlag(exports);
-parcelHelpers.export(exports, "stuffs", ()=>stuffs);
-const stuffs = [
-    54.06,
-    76.57,
-    106.5,
-    108.12,
-    107.28,
-    102.65,
-    80.84,
-    86.71,
-    106.86,
-    109.93
-];
-
-},{"@parcel/transformer-js/src/esmodule-helpers.js":"jnFvT"}],"7FeNt":[function(require,module,exports,__globalThis) {
+},{}],"7FeNt":[function(require,module,exports,__globalThis) {
 module.exports = module.bundle.resolve("muttonchops.f8c0a89d.jpg") + "?" + Date.now();
 
 },{}],"fmYJ2":[function(require,module,exports,__globalThis) {
@@ -49216,6 +48883,100 @@ $RefreshReg$(_c, "ScreenReaderTable");
   globalThis.$RefreshReg$ = prevRefreshReg;
   globalThis.$RefreshSig$ = prevRefreshSig;
 }
-},{"react/jsx-dev-runtime":"dVPUn","../data/averages-full":"9vTnr","@parcel/transformer-js/src/esmodule-helpers.js":"jnFvT","@parcel/transformer-react-refresh-wrap/lib/helpers/helpers.js":"7h6Pi"}]},["7KwkS","4dmnR"], "4dmnR", "parcelRequire15cd", {}, "./", "/", "http://localhost:1234")
+},{"react/jsx-dev-runtime":"dVPUn","../data/averages-full":"9vTnr","@parcel/transformer-js/src/esmodule-helpers.js":"jnFvT","@parcel/transformer-react-refresh-wrap/lib/helpers/helpers.js":"7h6Pi"}],"98NKg":[function(require,module,exports,__globalThis) {
+var $parcel$ReactRefreshHelpers$e14f = require("@parcel/transformer-react-refresh-wrap/lib/helpers/helpers.js");
+$parcel$ReactRefreshHelpers$e14f.init();
+var prevRefreshReg = globalThis.$RefreshReg$;
+var prevRefreshSig = globalThis.$RefreshSig$;
+$parcel$ReactRefreshHelpers$e14f.prelude(module);
+
+try {
+var parcelHelpers = require("@parcel/transformer-js/src/esmodule-helpers.js");
+parcelHelpers.defineInteropFlag(exports);
+parcelHelpers.export(exports, "ErrorScreen", ()=>ErrorScreen);
+var _jsxDevRuntime = require("react/jsx-dev-runtime");
+var _reactRouterDom = require("react-router-dom");
+var _s = $RefreshSig$();
+const ErrorScreen = ()=>{
+    _s();
+    const error = (0, _reactRouterDom.useRouteError)();
+    if ((0, _reactRouterDom.isRouteErrorResponse)(error) && error.status === 404) return /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("div", {
+        className: "container",
+        children: [
+            /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("h1", {
+                className: "masked",
+                children: /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)((0, _reactRouterDom.Link), {
+                    to: "/",
+                    children: "STACHECAST"
+                }, void 0, false, {
+                    fileName: "src/components/ErrorScreen.tsx",
+                    lineNumber: 10,
+                    columnNumber: 11
+                }, undefined)
+            }, void 0, false, {
+                fileName: "src/components/ErrorScreen.tsx",
+                lineNumber: 9,
+                columnNumber: 9
+            }, undefined),
+            /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("p", {
+                children: "Sorry, that page doesn\u2019t exist!"
+            }, void 0, false, {
+                fileName: "src/components/ErrorScreen.tsx",
+                lineNumber: 12,
+                columnNumber: 9
+            }, undefined),
+            /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)((0, _reactRouterDom.Link), {
+                to: "/",
+                children: "Back home"
+            }, void 0, false, {
+                fileName: "src/components/ErrorScreen.tsx",
+                lineNumber: 13,
+                columnNumber: 9
+            }, undefined)
+        ]
+    }, void 0, true, {
+        fileName: "src/components/ErrorScreen.tsx",
+        lineNumber: 8,
+        columnNumber: 7
+    }, undefined);
+    return /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("div", {
+        children: [
+            /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("p", {
+                children: error?.message || 'An unexpected error occurred.'
+            }, void 0, false, {
+                fileName: "src/components/ErrorScreen.tsx",
+                lineNumber: 20,
+                columnNumber: 7
+            }, undefined),
+            /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)((0, _reactRouterDom.Link), {
+                to: "/",
+                children: "Back home"
+            }, void 0, false, {
+                fileName: "src/components/ErrorScreen.tsx",
+                lineNumber: 21,
+                columnNumber: 7
+            }, undefined)
+        ]
+    }, void 0, true, {
+        fileName: "src/components/ErrorScreen.tsx",
+        lineNumber: 19,
+        columnNumber: 5
+    }, undefined);
+};
+_s(ErrorScreen, "oAgjgbJzsRXlB89+MoVumxMQqKM=", false, function() {
+    return [
+        (0, _reactRouterDom.useRouteError)
+    ];
+});
+_c = ErrorScreen;
+var _c;
+$RefreshReg$(_c, "ErrorScreen");
+
+  $parcel$ReactRefreshHelpers$e14f.postlude(module);
+} finally {
+  globalThis.$RefreshReg$ = prevRefreshReg;
+  globalThis.$RefreshSig$ = prevRefreshSig;
+}
+},{"react/jsx-dev-runtime":"dVPUn","react-router-dom":"fKeYf","@parcel/transformer-js/src/esmodule-helpers.js":"jnFvT","@parcel/transformer-react-refresh-wrap/lib/helpers/helpers.js":"7h6Pi"}]},["7KwkS","4dmnR"], "4dmnR", "parcelRequire15cd", {}, "./", "/", "http://localhost:1234")
 
 //# sourceMappingURL=stachecast.6efbc4f8.js.map

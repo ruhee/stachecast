@@ -11,6 +11,11 @@ html, body, #app {
   margin: 0;
 }
 
+body {
+  font-family: Libre Baskerville, serif;
+  line-height: 1.6;
+}
+
 #app {
   display: block;
 }
@@ -93,10 +98,6 @@ a:hover {
   color: #e8291c;
 }
 
-ul {
-  line-height: 1.4;
-}
-
 footer {
   color: #666;
   margin: 20px 0;
@@ -151,5 +152,9 @@ hr {
   padding: 0;
   position: absolute;
   overflow: hidden;
+}
+
+ul {
+  margin-bottom: 1rem;
 }
 /*# sourceMappingURL=stachecast.34b7aba5.css.map */
