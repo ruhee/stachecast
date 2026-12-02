@@ -28,7 +28,7 @@ export const Credits = () => (
     <ul>
       <li>
         <a
-          href="https://stachecast.lol/cease-sacramento-sept7.jpg"
+          href="https://stachecast.lol/cease-sacramento-sept-7.jpg"
           target="_blank"
           rel="noreferrer"
         >
