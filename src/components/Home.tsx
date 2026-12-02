@@ -175,6 +175,7 @@ export const Home = () => {
           labelImagesSources={labelImagesSources}
           title={stuffPlus.title}
           showLegend={false}
+          legendXMin={stuffPlus.legendXMin}
         />
         <ScreenReaderTable
           caption={stuffPlus.title}

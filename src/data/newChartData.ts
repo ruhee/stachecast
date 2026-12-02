@@ -176,6 +176,7 @@ export const newChartConfig = {
   },
   stuffPlus: {
     title: 'Stuff+ by style',
+    legendXMin: 40,
   },
   appearances: {
     title: 'Appearances per style',
