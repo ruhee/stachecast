@@ -103,6 +103,7 @@ export const Home = () => {
           labelImagesSources={labelImagesSources}
           title={kPercentage.title}
           showLegend={false}
+          legendXMin={kPercentage.legendXMin}
         />
         <ScreenReaderTable
           caption={kPercentage.title}

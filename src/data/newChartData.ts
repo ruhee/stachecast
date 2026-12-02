@@ -171,6 +171,7 @@ export const newChartConfig = {
     title: 'Strikeouts/9',
   },
   kPercentage: {
+    legendXMin: 18, // TODO: switch some of these to suggested min
     title: 'Strikeout %',
   },
   stuffPlus: {
