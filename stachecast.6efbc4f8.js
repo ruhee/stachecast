@@ -30308,7 +30308,7 @@ const Credits = ()=>/*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("div", {
                     /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("li", {
                         children: [
                             /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("a", {
-                                href: "https://stachecast.lol/cease-sacramento-sept7.jpg",
+                                href: "https://stachecast.lol/cease-sacramento-sept-7.jpg",
                                 target: "_blank",
                                 rel: "noreferrer",
                                 children: "Link preview"
