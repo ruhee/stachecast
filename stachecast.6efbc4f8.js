@@ -17514,7 +17514,7 @@ $RefreshReg$(_c1, "App");
   globalThis.$RefreshReg$ = prevRefreshReg;
   globalThis.$RefreshSig$ = prevRefreshSig;
 }
-},{"react/jsx-dev-runtime":"dVPUn","react-router-dom":"fKeYf","./components/Credits":"dQSXj","./components/ReleaseNotes":"bFBfa","./components/Home":"i0EQZ","./components/AltHome":"jMBTZ","./components/ErrorScreen":"98NKg","@parcel/transformer-js/src/esmodule-helpers.js":"jnFvT","@parcel/transformer-react-refresh-wrap/lib/helpers/helpers.js":"7h6Pi"}],"fKeYf":[function(require,module,exports,__globalThis) {
+},{"react/jsx-dev-runtime":"dVPUn","react-router-dom":"fKeYf","./components/Credits":"dQSXj","./components/ReleaseNotes":"bFBfa","./components/Home":"i0EQZ","./components/ErrorScreen":"98NKg","@parcel/transformer-js/src/esmodule-helpers.js":"jnFvT","@parcel/transformer-react-refresh-wrap/lib/helpers/helpers.js":"7h6Pi","./components/AltHome":"jMBTZ"}],"fKeYf":[function(require,module,exports,__globalThis) {
 /**
  * react-router-dom v7.18.4
  *
@@ -33298,281 +33298,7 @@ $RefreshReg$(_c, "Home");
   globalThis.$RefreshReg$ = prevRefreshReg;
   globalThis.$RefreshSig$ = prevRefreshSig;
 }
-},{"react/jsx-dev-runtime":"dVPUn","react-router-dom":"fKeYf","../data/common":"baGnG","../data/chartData":"kR6jO","./charts/BarChart":"fsRKI","@parcel/transformer-js/src/esmodule-helpers.js":"jnFvT","@parcel/transformer-react-refresh-wrap/lib/helpers/helpers.js":"7h6Pi"}],"baGnG":[function(require,module,exports,__globalThis) {
-var parcelHelpers = require("@parcel/transformer-js/src/esmodule-helpers.js");
-parcelHelpers.defineInteropFlag(exports);
-parcelHelpers.export(exports, "labelImagesSources", ()=>labelImagesSources);
-parcelHelpers.export(exports, "chartConfig", ()=>chartConfig);
-parcelHelpers.export(exports, "chartOptions", ()=>chartOptions);
-var _fullJpg = require("url:../assets/full.jpg");
-var _fullJpgDefault = parcelHelpers.interopDefault(_fullJpg);
-var _longJpg = require("url:../assets/long.jpg");
-var _longJpgDefault = parcelHelpers.interopDefault(_longJpg);
-var _shortJpg = require("url:../assets/short.jpg");
-var _shortJpgDefault = parcelHelpers.interopDefault(_shortJpg);
-var _stacheJpg = require("url:../assets/stache.jpg");
-var _stacheJpgDefault = parcelHelpers.interopDefault(_stacheJpg);
-const labelImagesSources = [
-    (0, _stacheJpgDefault.default),
-    (0, _shortJpgDefault.default),
-    (0, _fullJpgDefault.default),
-    (0, _longJpgDefault.default)
-];
-const chartConfig = {
-    velo: {
-        legendXMin: 94,
-        title: '2026 Average Fastball Velocity'
-    },
-    breaking: {
-        // legendXMin: 0,
-        title: '2026 Average Breaking Ball/Offspeed Velocity'
-    },
-    gameScore: {
-        legendXMin: 50,
-        title: '2026 Game Scores'
-    },
-    k9: {
-        legendXMin: 9,
-        title: '2026 Strikeouts/9'
-    }
-};
-const chartOptions = (titleText, loadedImages, showLegend = true, xMin = 0)=>({
-        responsive: true,
-        onHover: (event, chartElements)=>{
-            const target = event.native?.target;
-            if (target) target.style.cursor = chartElements.length > 0 ? 'pointer' : 'default';
-        },
-        maintainAspectRatio: false,
-        indexAxis: 'y',
-        layout: {
-            padding: {
-                left: 50
-            }
-        },
-        scales: {
-            x: {
-                beginAtZero: false,
-                min: xMin ? xMin : undefined,
-                grace: '3%'
-            },
-            y: {
-                grid: {
-                    drawOnChartArea: false
-                },
-                ticks: {
-                    // Distance between the Y-axis baseline border and the text strings
-                    padding: 8,
-                    display: false
-                }
-            }
-        },
-        plugins: {
-            legend: {
-                labels: {
-                    usePointStyle: true,
-                    pointStyle: 'rectRounded',
-                    font: {
-                        family: "'Libre Baskerville', serif"
-                    }
-                },
-                display: showLegend,
-                position: 'top',
-                onHover: (event)=>{
-                    const target = event.native?.target;
-                    if (target) target.style.cursor = 'pointer';
-                },
-                onLeave: (event)=>{
-                    const target = event.native?.target;
-                    if (target) target.style.cursor = 'default';
-                }
-            },
-            title: {
-                display: true,
-                text: titleText,
-                font: {
-                    size: 15
-                }
-            },
-            yAxisImageLabels: {
-                images: loadedImages
-            }
-        }
-    });
-
-},{"url:../assets/full.jpg":"lMeuX","url:../assets/long.jpg":"5dnxM","url:../assets/short.jpg":"9sWrN","url:../assets/stache.jpg":"crIGF","@parcel/transformer-js/src/esmodule-helpers.js":"jnFvT"}],"lMeuX":[function(require,module,exports,__globalThis) {
-module.exports = module.bundle.resolve("full.5b175b39.jpg") + "?" + Date.now();
-
-},{}],"5dnxM":[function(require,module,exports,__globalThis) {
-module.exports = module.bundle.resolve("long.77c6157c.jpg") + "?" + Date.now();
-
-},{}],"9sWrN":[function(require,module,exports,__globalThis) {
-module.exports = module.bundle.resolve("short.fc39774e.jpg") + "?" + Date.now();
-
-},{}],"crIGF":[function(require,module,exports,__globalThis) {
-module.exports = module.bundle.resolve("stache.0ea38e70.jpg") + "?" + Date.now();
-
-},{}],"kR6jO":[function(require,module,exports,__globalThis) {
-var parcelHelpers = require("@parcel/transformer-js/src/esmodule-helpers.js");
-parcelHelpers.defineInteropFlag(exports);
-parcelHelpers.export(exports, "breakingVeloData", ()=>breakingVeloData);
-parcelHelpers.export(exports, "gameScoreData", ()=>gameScoreData);
-parcelHelpers.export(exports, "k9data", ()=>k9data);
-parcelHelpers.export(exports, "veloData", ()=>veloData);
-var _averages = require("./averages");
-const breakingVeloData = {
-    labels: (0, _averages.formats),
-    datasets: [
-        {
-            label: 'Slider',
-            data: (0, _averages.averages)['Slider'],
-            backgroundColor: 'rgba(29, 45, 92, 0.5)',
-            borderWidth: 1,
-            borderColor: 'rgb(29, 45, 92)'
-        },
-        {
-            label: 'Sweeper',
-            data: (0, _averages.averages)['Sweeper'],
-            backgroundColor: 'rgba(108, 54, 124, 0.5)',
-            borderWidth: 1,
-            borderColor: 'rgb(108, 54, 124)'
-        },
-        {
-            label: 'Changeup',
-            data: (0, _averages.averages)['Change'],
-            backgroundColor: 'rgba(187, 52, 121, 0.5)',
-            borderWidth: 1,
-            borderColor: 'rgba(187, 52, 121, 1)'
-        },
-        {
-            label: 'Knuckle Curve',
-            data: (0, _averages.averages)['Knuckle curve'],
-            backgroundColor: 'rgba(255, 145, 0, 0.5)',
-            borderWidth: 1,
-            borderColor: 'rgb(255, 145, 0, 1)'
-        }
-    ]
-};
-const gameScoreData = {
-    labels: (0, _averages.formats),
-    datasets: [
-        {
-            label: 'Average',
-            data: (0, _averages.averages)['Game score'],
-            backgroundColor: 'rgba(140, 36, 97, 0.5)',
-            borderColor: 'rgba(140, 36, 97, 1)',
-            borderWidth: 1
-        },
-        {
-            label: 'Highest',
-            data: (0, _averages.averages)['Game score max'],
-            backgroundColor: 'rgba(19, 74, 142, 0.5)',
-            borderColor: 'rgba(19, 74, 142, 1)',
-            borderWidth: 1
-        }
-    ]
-};
-const k9data = {
-    labels: (0, _averages.formats),
-    datasets: [
-        {
-            label: 'K/9',
-            data: (0, _averages.averages)['K/9'],
-            backgroundColor: 'rgba(6, 86, 61, 0.5)',
-            borderColor: 'rgba(6, 86, 61, 1)',
-            borderWidth: 1
-        }
-    ]
-};
-const veloData = {
-    labels: (0, _averages.formats),
-    datasets: [
-        {
-            label: 'Four-seam',
-            data: (0, _averages.averages)['4 seam'],
-            backgroundColor: 'rgba(142, 16, 16, 0.5)',
-            borderColor: 'rgba(142, 16, 16, 1)',
-            borderWidth: 1
-        },
-        {
-            label: 'Sinker',
-            data: (0, _averages.averages)['Sinker'],
-            backgroundColor: 'rgba(94, 82, 185, 0.5)',
-            borderColor: 'rgba(94, 82, 185, 1)',
-            borderWidth: 1
-        }
-    ]
-};
-
-},{"./averages":"dOBoI","@parcel/transformer-js/src/esmodule-helpers.js":"jnFvT"}],"dOBoI":[function(require,module,exports,__globalThis) {
-// Generated by convertCsv.js from averages.csv. Do not edit by hand.
-var parcelHelpers = require("@parcel/transformer-js/src/esmodule-helpers.js");
-parcelHelpers.defineInteropFlag(exports);
-parcelHelpers.export(exports, "formats", ()=>formats);
-parcelHelpers.export(exports, "averages", ()=>averages);
-const formats = [
-    'Stache and soul patch',
-    'Short beard',
-    'Full beard',
-    'Long beard'
-];
-const averages = {
-    '4 seam': [
-        97.4,
-        96.7,
-        97,
-        95.9
-    ],
-    Sinker: [
-        95.9,
-        95.8,
-        96.2,
-        94.8
-    ],
-    Slider: [
-        89,
-        88.6,
-        89,
-        88
-    ],
-    Sweeper: [
-        83.3,
-        84.1,
-        82.8,
-        81.4
-    ],
-    Change: [
-        83.3,
-        82,
-        80.2,
-        78.6
-    ],
-    'Knuckle curve': [
-        82.3,
-        81.7,
-        81.9,
-        80.4
-    ],
-    'Game score': [
-        57.7,
-        55.4,
-        72.8,
-        66.9
-    ],
-    'Game score max': [
-        77,
-        72,
-        94,
-        82
-    ],
-    'K/9': [
-        13.25,
-        14.03,
-        11.7,
-        11.3
-    ]
-};
-
-},{"@parcel/transformer-js/src/esmodule-helpers.js":"jnFvT"}],"fsRKI":[function(require,module,exports,__globalThis) {
+},{"react/jsx-dev-runtime":"dVPUn","react-router-dom":"fKeYf","./charts/BarChart":"fsRKI","@parcel/transformer-js/src/esmodule-helpers.js":"jnFvT","@parcel/transformer-react-refresh-wrap/lib/helpers/helpers.js":"7h6Pi","../data/common":"baGnG","../data/chartData":"kR6jO"}],"fsRKI":[function(require,module,exports,__globalThis) {
 var $parcel$ReactRefreshHelpers$d53f = require("@parcel/transformer-react-refresh-wrap/lib/helpers/helpers.js");
 $parcel$ReactRefreshHelpers$d53f.init();
 var prevRefreshReg = globalThis.$RefreshReg$;
@@ -47643,7 +47369,375 @@ const yAxisImageLabelsPlugin = {
     }
 };
 
-},{"@parcel/transformer-js/src/esmodule-helpers.js":"jnFvT"}],"jMBTZ":[function(require,module,exports,__globalThis) {
+},{"@parcel/transformer-js/src/esmodule-helpers.js":"jnFvT"}],"baGnG":[function(require,module,exports,__globalThis) {
+var parcelHelpers = require("@parcel/transformer-js/src/esmodule-helpers.js");
+parcelHelpers.defineInteropFlag(exports);
+parcelHelpers.export(exports, "labelImagesSources", ()=>labelImagesSources);
+parcelHelpers.export(exports, "chartConfig", ()=>chartConfig);
+parcelHelpers.export(exports, "chartOptions", ()=>chartOptions);
+var _fullJpg = require("url:../assets/full.jpg");
+var _fullJpgDefault = parcelHelpers.interopDefault(_fullJpg);
+var _longJpg = require("url:../assets/long.jpg");
+var _longJpgDefault = parcelHelpers.interopDefault(_longJpg);
+var _shortJpg = require("url:../assets/short.jpg");
+var _shortJpgDefault = parcelHelpers.interopDefault(_shortJpg);
+var _stacheJpg = require("url:../assets/stache.jpg");
+var _stacheJpgDefault = parcelHelpers.interopDefault(_stacheJpg);
+const labelImagesSources = [
+    (0, _stacheJpgDefault.default),
+    (0, _shortJpgDefault.default),
+    (0, _fullJpgDefault.default),
+    (0, _longJpgDefault.default)
+];
+const chartConfig = {
+    velo: {
+        legendXMin: 94,
+        title: '2026 Average Fastball Velocity'
+    },
+    breaking: {
+        // legendXMin: 0,
+        title: '2026 Average Breaking Ball/Offspeed Velocity'
+    },
+    gameScore: {
+        legendXMin: 50,
+        title: '2026 Game Scores'
+    },
+    k9: {
+        legendXMin: 9,
+        title: '2026 Strikeouts/9'
+    }
+};
+const chartOptions = (titleText, loadedImages, showLegend = true, xMin = 0)=>({
+        responsive: true,
+        onHover: (event, chartElements)=>{
+            const target = event.native?.target;
+            if (target) target.style.cursor = chartElements.length > 0 ? 'pointer' : 'default';
+        },
+        maintainAspectRatio: false,
+        indexAxis: 'y',
+        layout: {
+            padding: {
+                left: 50
+            }
+        },
+        scales: {
+            x: {
+                beginAtZero: false,
+                min: xMin ? xMin : undefined,
+                grace: '3%'
+            },
+            y: {
+                grid: {
+                    drawOnChartArea: false
+                },
+                ticks: {
+                    // Distance between the Y-axis baseline border and the text strings
+                    padding: 8,
+                    display: false
+                }
+            }
+        },
+        plugins: {
+            legend: {
+                labels: {
+                    usePointStyle: true,
+                    pointStyle: 'rectRounded',
+                    font: {
+                        family: "'Libre Baskerville', serif"
+                    }
+                },
+                display: showLegend,
+                position: 'top',
+                onHover: (event)=>{
+                    const target = event.native?.target;
+                    if (target) target.style.cursor = 'pointer';
+                },
+                onLeave: (event)=>{
+                    const target = event.native?.target;
+                    if (target) target.style.cursor = 'default';
+                }
+            },
+            title: {
+                display: true,
+                text: titleText,
+                font: {
+                    size: 15
+                }
+            },
+            yAxisImageLabels: {
+                images: loadedImages
+            }
+        }
+    });
+
+},{"url:../assets/full.jpg":"lMeuX","url:../assets/long.jpg":"5dnxM","url:../assets/short.jpg":"9sWrN","url:../assets/stache.jpg":"crIGF","@parcel/transformer-js/src/esmodule-helpers.js":"jnFvT"}],"lMeuX":[function(require,module,exports,__globalThis) {
+module.exports = module.bundle.resolve("full.5b175b39.jpg") + "?" + Date.now();
+
+},{}],"5dnxM":[function(require,module,exports,__globalThis) {
+module.exports = module.bundle.resolve("long.77c6157c.jpg") + "?" + Date.now();
+
+},{}],"9sWrN":[function(require,module,exports,__globalThis) {
+module.exports = module.bundle.resolve("short.fc39774e.jpg") + "?" + Date.now();
+
+},{}],"crIGF":[function(require,module,exports,__globalThis) {
+module.exports = module.bundle.resolve("stache.0ea38e70.jpg") + "?" + Date.now();
+
+},{}],"kR6jO":[function(require,module,exports,__globalThis) {
+var parcelHelpers = require("@parcel/transformer-js/src/esmodule-helpers.js");
+parcelHelpers.defineInteropFlag(exports);
+parcelHelpers.export(exports, "breakingVeloData", ()=>breakingVeloData);
+parcelHelpers.export(exports, "gameScoreData", ()=>gameScoreData);
+parcelHelpers.export(exports, "k9data", ()=>k9data);
+parcelHelpers.export(exports, "veloData", ()=>veloData);
+var _averages = require("./averages");
+const breakingVeloData = {
+    labels: (0, _averages.formats),
+    datasets: [
+        {
+            label: 'Slider',
+            data: (0, _averages.averages)['Slider'],
+            backgroundColor: 'rgba(29, 45, 92, 0.5)',
+            borderWidth: 1,
+            borderColor: 'rgb(29, 45, 92)'
+        },
+        {
+            label: 'Sweeper',
+            data: (0, _averages.averages)['Sweeper'],
+            backgroundColor: 'rgba(108, 54, 124, 0.5)',
+            borderWidth: 1,
+            borderColor: 'rgb(108, 54, 124)'
+        },
+        {
+            label: 'Changeup',
+            data: (0, _averages.averages)['Change'],
+            backgroundColor: 'rgba(187, 52, 121, 0.5)',
+            borderWidth: 1,
+            borderColor: 'rgba(187, 52, 121, 1)'
+        },
+        {
+            label: 'Knuckle Curve',
+            data: (0, _averages.averages)['Knuckle curve'],
+            backgroundColor: 'rgba(255, 145, 0, 0.5)',
+            borderWidth: 1,
+            borderColor: 'rgb(255, 145, 0, 1)'
+        }
+    ]
+};
+const gameScoreData = {
+    labels: (0, _averages.formats),
+    datasets: [
+        {
+            label: 'Average',
+            data: (0, _averages.averages)['Game score'],
+            backgroundColor: 'rgba(140, 36, 97, 0.5)',
+            borderColor: 'rgba(140, 36, 97, 1)',
+            borderWidth: 1
+        },
+        {
+            label: 'Highest',
+            data: (0, _averages.averages)['Game score max'],
+            backgroundColor: 'rgba(19, 74, 142, 0.5)',
+            borderColor: 'rgba(19, 74, 142, 1)',
+            borderWidth: 1
+        }
+    ]
+};
+const k9data = {
+    labels: (0, _averages.formats),
+    datasets: [
+        {
+            label: 'K/9',
+            data: (0, _averages.averages)['K/9'],
+            backgroundColor: 'rgba(6, 86, 61, 0.5)',
+            borderColor: 'rgba(6, 86, 61, 1)',
+            borderWidth: 1
+        }
+    ]
+};
+const veloData = {
+    labels: (0, _averages.formats),
+    datasets: [
+        {
+            label: 'Four-seam',
+            data: (0, _averages.averages)['4 seam'],
+            backgroundColor: 'rgba(142, 16, 16, 0.5)',
+            borderColor: 'rgba(142, 16, 16, 1)',
+            borderWidth: 1
+        },
+        {
+            label: 'Sinker',
+            data: (0, _averages.averages)['Sinker'],
+            backgroundColor: 'rgba(94, 82, 185, 0.5)',
+            borderColor: 'rgba(94, 82, 185, 1)',
+            borderWidth: 1
+        }
+    ]
+};
+
+},{"./averages":"dOBoI","@parcel/transformer-js/src/esmodule-helpers.js":"jnFvT"}],"dOBoI":[function(require,module,exports,__globalThis) {
+// Generated by convertCsv.js from averages.csv. Do not edit by hand.
+var parcelHelpers = require("@parcel/transformer-js/src/esmodule-helpers.js");
+parcelHelpers.defineInteropFlag(exports);
+parcelHelpers.export(exports, "formats", ()=>formats);
+parcelHelpers.export(exports, "averages", ()=>averages);
+const formats = [
+    'Stache and soul patch',
+    'Short beard',
+    'Full beard',
+    'Long beard'
+];
+const averages = {
+    '4 seam': [
+        97.4,
+        96.7,
+        97,
+        95.9
+    ],
+    Sinker: [
+        95.9,
+        95.8,
+        96.2,
+        94.8
+    ],
+    Slider: [
+        89,
+        88.6,
+        89,
+        88
+    ],
+    Sweeper: [
+        83.3,
+        84.1,
+        82.8,
+        81.4
+    ],
+    Change: [
+        83.3,
+        82,
+        80.2,
+        78.6
+    ],
+    'Knuckle curve': [
+        82.3,
+        81.7,
+        81.9,
+        80.4
+    ],
+    'Game score': [
+        57.7,
+        55.4,
+        72.8,
+        66.9
+    ],
+    'Game score max': [
+        77,
+        72,
+        94,
+        82
+    ],
+    'K/9': [
+        13.25,
+        14.03,
+        11.7,
+        11.3
+    ]
+};
+
+},{"@parcel/transformer-js/src/esmodule-helpers.js":"jnFvT"}],"98NKg":[function(require,module,exports,__globalThis) {
+var $parcel$ReactRefreshHelpers$e14f = require("@parcel/transformer-react-refresh-wrap/lib/helpers/helpers.js");
+$parcel$ReactRefreshHelpers$e14f.init();
+var prevRefreshReg = globalThis.$RefreshReg$;
+var prevRefreshSig = globalThis.$RefreshSig$;
+$parcel$ReactRefreshHelpers$e14f.prelude(module);
+
+try {
+var parcelHelpers = require("@parcel/transformer-js/src/esmodule-helpers.js");
+parcelHelpers.defineInteropFlag(exports);
+parcelHelpers.export(exports, "ErrorScreen", ()=>ErrorScreen);
+var _jsxDevRuntime = require("react/jsx-dev-runtime");
+var _reactRouterDom = require("react-router-dom");
+var _s = $RefreshSig$();
+const ErrorScreen = ()=>{
+    _s();
+    const error = (0, _reactRouterDom.useRouteError)();
+    if ((0, _reactRouterDom.isRouteErrorResponse)(error) && error.status === 404) return /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("div", {
+        className: "container",
+        children: [
+            /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("h1", {
+                className: "masked",
+                children: /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)((0, _reactRouterDom.Link), {
+                    to: "/",
+                    children: "STACHECAST"
+                }, void 0, false, {
+                    fileName: "src/components/ErrorScreen.tsx",
+                    lineNumber: 10,
+                    columnNumber: 11
+                }, undefined)
+            }, void 0, false, {
+                fileName: "src/components/ErrorScreen.tsx",
+                lineNumber: 9,
+                columnNumber: 9
+            }, undefined),
+            /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("p", {
+                children: "Sorry, that page doesn\u2019t exist!"
+            }, void 0, false, {
+                fileName: "src/components/ErrorScreen.tsx",
+                lineNumber: 12,
+                columnNumber: 9
+            }, undefined),
+            /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)((0, _reactRouterDom.Link), {
+                to: "/",
+                children: "Back home"
+            }, void 0, false, {
+                fileName: "src/components/ErrorScreen.tsx",
+                lineNumber: 13,
+                columnNumber: 9
+            }, undefined)
+        ]
+    }, void 0, true, {
+        fileName: "src/components/ErrorScreen.tsx",
+        lineNumber: 8,
+        columnNumber: 7
+    }, undefined);
+    return /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("div", {
+        children: [
+            /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("p", {
+                children: error?.message || 'An unexpected error occurred.'
+            }, void 0, false, {
+                fileName: "src/components/ErrorScreen.tsx",
+                lineNumber: 20,
+                columnNumber: 7
+            }, undefined),
+            /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)((0, _reactRouterDom.Link), {
+                to: "/",
+                children: "Back home"
+            }, void 0, false, {
+                fileName: "src/components/ErrorScreen.tsx",
+                lineNumber: 21,
+                columnNumber: 7
+            }, undefined)
+        ]
+    }, void 0, true, {
+        fileName: "src/components/ErrorScreen.tsx",
+        lineNumber: 19,
+        columnNumber: 5
+    }, undefined);
+};
+_s(ErrorScreen, "oAgjgbJzsRXlB89+MoVumxMQqKM=", false, function() {
+    return [
+        (0, _reactRouterDom.useRouteError)
+    ];
+});
+_c = ErrorScreen;
+var _c;
+$RefreshReg$(_c, "ErrorScreen");
+
+  $parcel$ReactRefreshHelpers$e14f.postlude(module);
+} finally {
+  globalThis.$RefreshReg$ = prevRefreshReg;
+  globalThis.$RefreshSig$ = prevRefreshSig;
+}
+},{"react/jsx-dev-runtime":"dVPUn","react-router-dom":"fKeYf","@parcel/transformer-js/src/esmodule-helpers.js":"jnFvT","@parcel/transformer-react-refresh-wrap/lib/helpers/helpers.js":"7h6Pi"}],"jMBTZ":[function(require,module,exports,__globalThis) {
 var $parcel$ReactRefreshHelpers$3e7a = require("@parcel/transformer-react-refresh-wrap/lib/helpers/helpers.js");
 $parcel$ReactRefreshHelpers$3e7a.init();
 var prevRefreshReg = globalThis.$RefreshReg$;
@@ -48145,7 +48239,7 @@ const AltHome = ()=>{
                 children: [
                     "We\u2019re looking at ",
                     (0, _newChartData.totalStarts),
-                    " appearances over 8 seasons, and the \u2019stache styles make up the majority of those. Cease is clean-shaven by far the least often of any style, which explains why it freaked the Padres out so much."
+                    " appearances over 8 seasons, and the \u2019stache styles make up the majority of those\u2014Cease is clean-shaven by far the least often of any style, which explains why it freaked the Padres out so much."
                 ]
             }, void 0, true, {
                 fileName: "src/components/AltHome.tsx",
@@ -48153,7 +48247,7 @@ const AltHome = ()=>{
                 columnNumber: 7
             }, undefined),
             /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("p", {
-                children: "So after all this, what can we conclude?"
+                children: "So, after all this, what can we conclude?"
             }, void 0, false, {
                 fileName: "src/components/AltHome.tsx",
                 lineNumber: 242,
@@ -48161,13 +48255,13 @@ const AltHome = ()=>{
             }, undefined),
             /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("p", {
                 children: [
-                    "As we\u2019ve seen, the \u2019stache & patch performs very respectably on many metrics including velocity and ",
+                    "As we\u2019ve seen, the \u2019stache & patch performs very respectably on many metrics, including velocity and ",
                     /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("em", {
                         children: "stuff"
                     }, void 0, false, {
                         fileName: "src/components/AltHome.tsx",
-                        lineNumber: 243,
-                        columnNumber: 122
+                        lineNumber: 245,
+                        columnNumber: 49
                     }, undefined),
                     "; it makes sense that Cease returns to that well so often. It\u2019s working."
                 ]
@@ -48177,10 +48271,10 @@ const AltHome = ()=>{
                 columnNumber: 7
             }, undefined),
             /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("p", {
-                children: "On the other hand, the respectably-long beard appears to be great for things like high strikeout rate and generally going deep into a game."
+                children: "On the other hand, the respectably-long beard outdoes everything else on things like high strikeout rate and generally going deep into a game."
             }, void 0, false, {
                 fileName: "src/components/AltHome.tsx",
-                lineNumber: 244,
+                lineNumber: 248,
                 columnNumber: 7
             }, undefined),
             /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("p", {
@@ -48190,7 +48284,7 @@ const AltHome = ()=>{
                 ]
             }, void 0, true, {
                 fileName: "src/components/AltHome.tsx",
-                lineNumber: 245,
+                lineNumber: 252,
                 columnNumber: 7
             }, undefined),
             /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("div", {
@@ -48202,7 +48296,7 @@ const AltHome = ()=>{
                         alt: "Hugh Jackman as Wolverine with mutton chops"
                     }, void 0, false, {
                         fileName: "src/components/AltHome.tsx",
-                        lineNumber: 252,
+                        lineNumber: 259,
                         columnNumber: 9
                     }, undefined),
                     /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("img", {
@@ -48210,7 +48304,7 @@ const AltHome = ()=>{
                         alt: "A colourized photo of a Victorian man with mutton chops and a mustache"
                     }, void 0, false, {
                         fileName: "src/components/AltHome.tsx",
-                        lineNumber: 257,
+                        lineNumber: 264,
                         columnNumber: 9
                     }, undefined),
                     /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("img", {
@@ -48218,25 +48312,25 @@ const AltHome = ()=>{
                         alt: "Lemmy with mutton chops"
                     }, void 0, false, {
                         fileName: "src/components/AltHome.tsx",
-                        lineNumber: 261,
+                        lineNumber: 268,
                         columnNumber: 9
                     }, undefined)
                 ]
             }, void 0, true, {
                 fileName: "src/components/AltHome.tsx",
-                lineNumber: 251,
+                lineNumber: 258,
                 columnNumber: 7
             }, undefined),
             /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("p", {
                 children: "I\u2019m just saying, the 2027 Cy Young is within your reach. Think about it. \u26BE\uFE0F"
             }, void 0, false, {
                 fileName: "src/components/AltHome.tsx",
-                lineNumber: 263,
+                lineNumber: 270,
                 columnNumber: 7
             }, undefined),
             /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("hr", {}, void 0, false, {
                 fileName: "src/components/AltHome.tsx",
-                lineNumber: 267,
+                lineNumber: 274,
                 columnNumber: 7
             }, undefined),
             /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("footer", {
@@ -48249,7 +48343,7 @@ const AltHome = ()=>{
                                         children: "1"
                                     }, void 0, false, {
                                         fileName: "src/components/AltHome.tsx",
-                                        lineNumber: 271,
+                                        lineNumber: 278,
                                         columnNumber: 13
                                     }, undefined),
                                     " In 2026,",
@@ -48259,7 +48353,7 @@ const AltHome = ()=>{
                                         children: "Savant says"
                                     }, void 0, false, {
                                         fileName: "src/components/AltHome.tsx",
-                                        lineNumber: 272,
+                                        lineNumber: 279,
                                         columnNumber: 13
                                     }, undefined),
                                     ' ',
@@ -48270,18 +48364,18 @@ const AltHome = ()=>{
                                         children: "\u21A9"
                                     }, void 0, false, {
                                         fileName: "src/components/AltHome.tsx",
-                                        lineNumber: 276,
+                                        lineNumber: 283,
                                         columnNumber: 13
                                     }, undefined)
                                 ]
                             }, void 0, true, {
                                 fileName: "src/components/AltHome.tsx",
-                                lineNumber: 270,
+                                lineNumber: 277,
                                 columnNumber: 11
                             }, undefined),
                             /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("br", {}, void 0, false, {
                                 fileName: "src/components/AltHome.tsx",
-                                lineNumber: 280,
+                                lineNumber: 287,
                                 columnNumber: 11
                             }, undefined),
                             /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("span", {
@@ -48290,7 +48384,7 @@ const AltHome = ()=>{
                                         children: "2"
                                     }, void 0, false, {
                                         fileName: "src/components/AltHome.tsx",
-                                        lineNumber: 282,
+                                        lineNumber: 289,
                                         columnNumber: 13
                                     }, undefined),
                                     " Are you kidding me, I\u2019m not doing that.\xa0",
@@ -48300,19 +48394,19 @@ const AltHome = ()=>{
                                         children: "\u21A9"
                                     }, void 0, false, {
                                         fileName: "src/components/AltHome.tsx",
-                                        lineNumber: 283,
+                                        lineNumber: 290,
                                         columnNumber: 13
                                     }, undefined)
                                 ]
                             }, void 0, true, {
                                 fileName: "src/components/AltHome.tsx",
-                                lineNumber: 281,
+                                lineNumber: 288,
                                 columnNumber: 11
                             }, undefined)
                         ]
                     }, void 0, true, {
                         fileName: "src/components/AltHome.tsx",
-                        lineNumber: 269,
+                        lineNumber: 276,
                         columnNumber: 9
                     }, undefined),
                     /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("p", {
@@ -48320,17 +48414,17 @@ const AltHome = ()=>{
                             children: "Data includes all MLB regular season, postseason, and All-Star Game appearances, 2019-2026."
                         }, void 0, false, {
                             fileName: "src/components/AltHome.tsx",
-                            lineNumber: 289,
+                            lineNumber: 296,
                             columnNumber: 11
                         }, undefined)
                     }, void 0, false, {
                         fileName: "src/components/AltHome.tsx",
-                        lineNumber: 288,
+                        lineNumber: 295,
                         columnNumber: 9
                     }, undefined),
                     /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("hr", {}, void 0, false, {
                         fileName: "src/components/AltHome.tsx",
-                        lineNumber: 294,
+                        lineNumber: 301,
                         columnNumber: 9
                     }, undefined),
                     /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("p", {
@@ -48342,7 +48436,7 @@ const AltHome = ()=>{
                                 children: "Ruhee"
                             }, void 0, false, {
                                 fileName: "src/components/AltHome.tsx",
-                                lineNumber: 297,
+                                lineNumber: 304,
                                 columnNumber: 11
                             }, undefined),
                             ", the stupid brain behind the",
@@ -48352,7 +48446,7 @@ const AltHome = ()=>{
                                 children: "David Price Nickname Generator"
                             }, void 0, false, {
                                 fileName: "src/components/AltHome.tsx",
-                                lineNumber: 299,
+                                lineNumber: 306,
                                 columnNumber: 11
                             }, undefined),
                             ' ',
@@ -48361,7 +48455,7 @@ const AltHome = ()=>{
                         ]
                     }, void 0, true, {
                         fileName: "src/components/AltHome.tsx",
-                        lineNumber: 295,
+                        lineNumber: 302,
                         columnNumber: 9
                     }, undefined),
                     /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)((0, _reactRouterDom.Link), {
@@ -48369,7 +48463,7 @@ const AltHome = ()=>{
                         children: "Data and photo credits are here"
                     }, void 0, false, {
                         fileName: "src/components/AltHome.tsx",
-                        lineNumber: 304,
+                        lineNumber: 311,
                         columnNumber: 9
                     }, undefined),
                     ", and",
@@ -48379,7 +48473,7 @@ const AltHome = ()=>{
                         children: "release notes here"
                     }, void 0, false, {
                         fileName: "src/components/AltHome.tsx",
-                        lineNumber: 305,
+                        lineNumber: 312,
                         columnNumber: 9
                     }, undefined),
                     ". You can also",
@@ -48389,7 +48483,7 @@ const AltHome = ()=>{
                         children: "email me"
                     }, void 0, false, {
                         fileName: "src/components/AltHome.tsx",
-                        lineNumber: 306,
+                        lineNumber: 313,
                         columnNumber: 9
                     }, undefined),
                     ".",
@@ -48397,13 +48491,13 @@ const AltHome = ()=>{
                         children: "Sincerest and most sheepish apologies to Dylan Cease. \uD83D\uDC51"
                     }, void 0, false, {
                         fileName: "src/components/AltHome.tsx",
-                        lineNumber: 307,
+                        lineNumber: 314,
                         columnNumber: 9
                     }, undefined)
                 ]
             }, void 0, true, {
                 fileName: "src/components/AltHome.tsx",
-                lineNumber: 268,
+                lineNumber: 275,
                 columnNumber: 7
             }, undefined)
         ]
@@ -49122,100 +49216,6 @@ $RefreshReg$(_c, "ScreenReaderTable");
   globalThis.$RefreshReg$ = prevRefreshReg;
   globalThis.$RefreshSig$ = prevRefreshSig;
 }
-},{"react/jsx-dev-runtime":"dVPUn","../data/averages-full":"9vTnr","@parcel/transformer-js/src/esmodule-helpers.js":"jnFvT","@parcel/transformer-react-refresh-wrap/lib/helpers/helpers.js":"7h6Pi"}],"98NKg":[function(require,module,exports,__globalThis) {
-var $parcel$ReactRefreshHelpers$e14f = require("@parcel/transformer-react-refresh-wrap/lib/helpers/helpers.js");
-$parcel$ReactRefreshHelpers$e14f.init();
-var prevRefreshReg = globalThis.$RefreshReg$;
-var prevRefreshSig = globalThis.$RefreshSig$;
-$parcel$ReactRefreshHelpers$e14f.prelude(module);
-
-try {
-var parcelHelpers = require("@parcel/transformer-js/src/esmodule-helpers.js");
-parcelHelpers.defineInteropFlag(exports);
-parcelHelpers.export(exports, "ErrorScreen", ()=>ErrorScreen);
-var _jsxDevRuntime = require("react/jsx-dev-runtime");
-var _reactRouterDom = require("react-router-dom");
-var _s = $RefreshSig$();
-const ErrorScreen = ()=>{
-    _s();
-    const error = (0, _reactRouterDom.useRouteError)();
-    if ((0, _reactRouterDom.isRouteErrorResponse)(error) && error.status === 404) return /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("div", {
-        className: "container",
-        children: [
-            /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("h1", {
-                className: "masked",
-                children: /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)((0, _reactRouterDom.Link), {
-                    to: "/",
-                    children: "STACHECAST"
-                }, void 0, false, {
-                    fileName: "src/components/ErrorScreen.tsx",
-                    lineNumber: 10,
-                    columnNumber: 11
-                }, undefined)
-            }, void 0, false, {
-                fileName: "src/components/ErrorScreen.tsx",
-                lineNumber: 9,
-                columnNumber: 9
-            }, undefined),
-            /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("p", {
-                children: "Sorry, that page doesn\u2019t exist!"
-            }, void 0, false, {
-                fileName: "src/components/ErrorScreen.tsx",
-                lineNumber: 12,
-                columnNumber: 9
-            }, undefined),
-            /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)((0, _reactRouterDom.Link), {
-                to: "/",
-                children: "Back home"
-            }, void 0, false, {
-                fileName: "src/components/ErrorScreen.tsx",
-                lineNumber: 13,
-                columnNumber: 9
-            }, undefined)
-        ]
-    }, void 0, true, {
-        fileName: "src/components/ErrorScreen.tsx",
-        lineNumber: 8,
-        columnNumber: 7
-    }, undefined);
-    return /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("div", {
-        children: [
-            /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("p", {
-                children: error?.message || 'An unexpected error occurred.'
-            }, void 0, false, {
-                fileName: "src/components/ErrorScreen.tsx",
-                lineNumber: 20,
-                columnNumber: 7
-            }, undefined),
-            /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)((0, _reactRouterDom.Link), {
-                to: "/",
-                children: "Back home"
-            }, void 0, false, {
-                fileName: "src/components/ErrorScreen.tsx",
-                lineNumber: 21,
-                columnNumber: 7
-            }, undefined)
-        ]
-    }, void 0, true, {
-        fileName: "src/components/ErrorScreen.tsx",
-        lineNumber: 19,
-        columnNumber: 5
-    }, undefined);
-};
-_s(ErrorScreen, "oAgjgbJzsRXlB89+MoVumxMQqKM=", false, function() {
-    return [
-        (0, _reactRouterDom.useRouteError)
-    ];
-});
-_c = ErrorScreen;
-var _c;
-$RefreshReg$(_c, "ErrorScreen");
-
-  $parcel$ReactRefreshHelpers$e14f.postlude(module);
-} finally {
-  globalThis.$RefreshReg$ = prevRefreshReg;
-  globalThis.$RefreshSig$ = prevRefreshSig;
-}
-},{"react/jsx-dev-runtime":"dVPUn","react-router-dom":"fKeYf","@parcel/transformer-js/src/esmodule-helpers.js":"jnFvT","@parcel/transformer-react-refresh-wrap/lib/helpers/helpers.js":"7h6Pi"}]},["7KwkS","4dmnR"], "4dmnR", "parcelRequire15cd", {}, "./", "/", "http://localhost:1234")
+},{"react/jsx-dev-runtime":"dVPUn","../data/averages-full":"9vTnr","@parcel/transformer-js/src/esmodule-helpers.js":"jnFvT","@parcel/transformer-react-refresh-wrap/lib/helpers/helpers.js":"7h6Pi"}]},["7KwkS","4dmnR"], "4dmnR", "parcelRequire15cd", {}, "./", "/", "http://localhost:1234")
 
 //# sourceMappingURL=stachecast.6efbc4f8.js.map
