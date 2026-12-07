@@ -259,11 +259,11 @@ export const Home = () => {
       </p>
       <div className="intro-images">
         <img
+          className="mobile-hidden"
           src={wolverine}
           alt="Hugh Jackman as Wolverine with mutton chops"
         />
         <img
-          className="mobile-hidden"
           src={muttonchops}
           alt="A colourized photo of a Victorian man with mutton chops and a mustache"
         />
