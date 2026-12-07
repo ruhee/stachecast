@@ -110,7 +110,7 @@ export const Home = () => {
           data={[{ name: 'K%', values: averages['K%'] }]}
         />
         <p>
-          If we look at Cease&rsquo;s strikeout rate , it&rsquo;s obvious that
+          If we look at Cease&rsquo;s strikeout rate, it&rsquo;s obvious that
           having little to no facial hair is a poor choice. Strikeouts tick way
           up once the &rsquo;stache appears on the scene, and stay up.
           (Interestingly, the{' '}
