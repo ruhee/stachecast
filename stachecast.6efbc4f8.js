@@ -33772,6 +33772,7 @@ const Home = ()=>{
                 className: "intro-images",
                 children: [
                     /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("img", {
+                        className: "mobile-hidden",
                         src: (0, _wolverineJpgDefault.default),
                         alt: "Hugh Jackman as Wolverine with mutton chops"
                     }, void 0, false, {
@@ -33780,12 +33781,11 @@ const Home = ()=>{
                         columnNumber: 9
                     }, undefined),
                     /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("img", {
-                        className: "mobile-hidden",
                         src: (0, _muttonchopsJpgDefault.default),
                         alt: "A colourized photo of a Victorian man with mutton chops and a mustache"
                     }, void 0, false, {
                         fileName: "src/components/Home.tsx",
-                        lineNumber: 265,
+                        lineNumber: 266,
                         columnNumber: 9
                     }, undefined),
                     /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("img", {
